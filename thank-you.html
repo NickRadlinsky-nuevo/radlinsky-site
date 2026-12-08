@@ -100,7 +100,7 @@ footer{padding:24px;text-align:center;font-size:13px;color:var(--muted)}
   <div class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 12.5 9.5 18 20 6"/></svg></div>
   <p class="eyebrow">Оплата пройшла успішно</p>
   <h1>Дякуємо!</h1>
-  <p class="lede">Ми вже отримали вашу оплату. Менеджер зв'яжеться з вами протягом робочого дня та надасть доступ до всіх матеріалів.</p>
+  <p class="lede" id="ty-lede">Ми вже отримали вашу оплату. Менеджер зв'яжеться з вами протягом робочого дня та надасть доступ до всіх матеріалів.</p>
   <div class="card">Якщо лист або дзвінок не надійшли протягом робочого дня — напишіть нам, і ми все вирішимо: <b>+38 (066) 191-83-00</b></div>
   <a class="btn" href="index.html">На головну</a>
   <p class="contact">Питання? <a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></p>
@@ -132,5 +132,7 @@ if(c&&en&&'IntersectionObserver' in window){
  new IntersectionObserver(function(x){vis=x[0].isIntersecting;up()}).observe(en);}
 })();
 </script>
+<script>(function(){var p=new URLSearchParams(location.search).get('p'),e=document.getElementById('ty-lede');
+if(e&&(p==='vebinary-2026'||p==='kurs-online'))e.textContent='Ми вже отримали вашу оплату. Лист із доступом до записів уже надіслано на вашу електронну пошту — перевірте також папку «Спам». Якщо листа немає, зателефонуйте: +38 (066) 191-83-00.';})();</script>
 </body>
 </html>
