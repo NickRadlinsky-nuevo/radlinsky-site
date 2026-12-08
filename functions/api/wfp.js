@@ -168,6 +168,16 @@ export function isCourse(d) {
   return name.includes("онлайн") && name.includes("курс") && name.includes("радлінськ");
 }
 
+// Комплект «7 онлайн майстер-класів 2026» (новорічна акція, 2 999 грн): лист із посиланням на сторінку записів.
+// Назва товару у WayForPay має містити «комплект» і «майстер-клас».
+const MK_URL = SITE + "/kabinet/mk7-d6d2b62940/";
+const MK_AMOUNTS = new Set([2999]);
+export function isBundle(d) {
+  const name = (Array.isArray(d.products) && d.products[0] ? String(d.products[0].name || "") : "").toLowerCase().trim();
+  if (!name) return MK_AMOUNTS.has(Number(d.amount));
+  return name.includes("комплект") && name.includes("майстер-клас");
+}
+
 const esc = (s) => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
 export function buyerEmail(pass) {
@@ -200,15 +210,40 @@ export function buyerEmail(pass) {
   return { subject, text, html };
 }
 
+export function bundleEmail() {
+  const subject = "Ваш доступ до комплекту «7 онлайн майстер-класів 2026»";
+  const L1 = "Оплату отримано, дякуємо. Доступ до комплекту «7 онлайн майстер-класів «Аполлонії» 2026» для вас відкрито.";
+  const L2 = "На сторінці сім майстер-класів Сергія Радлінського, Ольги Пономаренко та Наталії Синициної, близько 40 годин відео. Дивитися можна з будь-якого пристрою і в будь-якому порядку. Доступ діє 6 місяців з дня оплати.";
+  const L3 = "Збережіть цей лист, щоб посилання було під рукою. Воно персональне — будь ласка, не передавайте його іншим.";
+  const L4 = "Будь ласка, надішліть у відповідь на цей лист свої дані для отримання сертифіката на 20 балів БПР за 2026 рік:";
+  const L5 = "Якщо щось не відкривається, просто дайте відповідь на цей лист або зателефонуйте: +38 (066) 191-83-00.";
+  const text = ["Вітаємо!", "", L1, "", "Сторінка із записами: " + MK_URL, "", L2, "", L3, "", L4,
+    ...ASK.map(x => "• " + x), "", L5, "", "З повагою,", "Навчальний центр «Аполлонія»"].join("\n");
+  const P = 'style="margin:0 0 16px;font:16px/1.55 Arial,Helvetica,sans-serif;color:#1f1611"';
+  const html = `<!doctype html><html lang="uk"><body style="margin:0;padding:24px;background:#faf5e8">
+<div style="max-width:560px;margin:0 auto;background:#ffffff;border-radius:12px;padding:28px">
+<p ${P}>Вітаємо!</p>
+<p ${P}>${L1}</p>
+<p ${P}>Сторінка із записами: <a href="${MK_URL}">${MK_URL}</a></p>
+<p ${P}>${L2}</p>
+<p ${P}>${L3}</p>
+<p ${P}>${L4}</p>
+<ul style="margin:0 0 16px;padding-left:22px;font:16px/1.7 Arial,Helvetica,sans-serif;color:#1f1611">${ASK.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
+<p ${P}>${L5}</p>
+<p ${P} >З повагою,<br>Навчальний центр «Аполлонія»</p>
+</div></body></html>`;
+  return { subject, text, html };
+}
+
 function b64utf8(s) {
   const bytes = enc.encode(s); let bin = "";
   for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
   return btoa(bin);
 }
 
-async function sendBuyerEmail(to, name, env, fromName) {
+async function sendBuyerEmail(to, name, env, fromName, msg) {
   const key = env.SENDPULSE_API_KEY || env.SENDPULSE_ID;
-  const m = buyerEmail(env.KABINET_PASS);
+  const m = msg || buyerEmail(env.KABINET_PASS);
   const sender = String(env.SENDER_EMAIL).trim().toLowerCase();
   const from = fromName === null ? { email: sender } : { name: fromName || env.SENDER_NAME || FROM_NAME, email: sender };
   const r = await fetch("https://api.sendpulse.com/smtp/emails", {
@@ -257,7 +292,8 @@ export async function onRequestGet({ request, env }) {
     const dest = custom ? want : env.SENDER_EMAIL;
     // Діагностика: якщо SendPulse відхиляє відправника, пробуємо його ім'я так, як воно записане в SendPulse, потім без імені.
     const tried = [];
-    let m = await sendBuyerEmail(dest, "", env); tried.push({ from_name: "default", status: m.status });
+    const msg = new URL(request.url).searchParams.get("kind") === "mk" ? bundleEmail() : undefined;
+    let m = await sendBuyerEmail(dest, "", env, undefined, msg); tried.push({ from_name: "default", status: m.status });
     if (!m.ok) {
       let spName = null;
       try {
@@ -266,8 +302,8 @@ export async function onRequestGet({ request, env }) {
         const me = String(env.SENDER_EMAIL).trim().toLowerCase();
         spName = (list.find(x => String(x.email).toLowerCase() === me) || {}).name || null;
       } catch (_) {}
-      if (spName) { m = await sendBuyerEmail(dest, "", env, spName); tried.push({ from_name: "as_in_sendpulse", value: spName, status: m.status }); }
-      if (!m.ok) { m = await sendBuyerEmail(dest, "", env, null); tried.push({ from_name: "none", status: m.status }); }
+      if (spName) { m = await sendBuyerEmail(dest, "", env, spName, msg); tried.push({ from_name: "as_in_sendpulse", value: spName, status: m.status }); }
+      if (!m.ok) { m = await sendBuyerEmail(dest, "", env, null, msg); tried.push({ from_name: "none", status: m.status }); }
     }
     return Response.json({ emailtest: true, to: custom ? "X-Test-To" : "SENDER_EMAIL", tried, status: m.status, ok: m.ok, response: m.text,
       buyer_email_on: env.BUYER_EMAIL_ON === "1" }, { headers: { "Cache-Control": "no-store" } });
@@ -313,7 +349,7 @@ export async function onRequestPost({ request, env }) {
 
     // Будова сповіщення без особистих даних — щоб бачити, за чим відрізняти курс від інших товарів.
     const prods = Array.isArray(data.products) ? data.products.map(p => p && p.name) : null;
-    console.log("wfp: поля", Object.keys(data).join(","), "| товари", JSON.stringify(prods), "| курс:", isCourse(data));
+    console.log("wfp: поля", Object.keys(data).join(","), "| товари", JSON.stringify(prods), "| курс:", isCourse(data), "| комплект:", isBundle(data));
     if (!isCourse(data) && COURSE_AMOUNTS.has(Number(data.amount)))
       console.log("wfp: УВАГА сума як у курсу, але назва товару не розпізнана — лист не надіслано", data.orderReference);
 
@@ -323,6 +359,12 @@ export async function onRequestPost({ request, env }) {
       const m = await sendBuyerEmail(email, String(data.clientName || "").trim(), env);
       console.log("wfp: лист покупцю", data.orderReference, "→ sendpulse", m.status, m.ok ? "" : m.text);
       // Лист не пішов — не підтверджуємо, WayForPay повторить (Meta дублікат зіллє).
+      if (!m.ok) return new Response("email error", { status: 502 });
+    }
+    if (env.BUYER_EMAIL_ON === "1" && (env.SENDPULSE_API_KEY || env.SENDPULSE_ID)
+        && env.SENDER_EMAIL && !isCourse(data) && isBundle(data) && email.includes("@")) {
+      const m = await sendBuyerEmail(email, String(data.clientName || "").trim(), env, undefined, bundleEmail());
+      console.log("wfp: лист покупцю комплекту", data.orderReference, "→ sendpulse", m.status, m.ok ? "" : m.text);
       if (!m.ok) return new Response("email error", { status: 502 });
     }
   } else {
