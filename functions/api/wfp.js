@@ -8,6 +8,9 @@
 //   META_TEST_EVENT_CODE  — необов'язково: код із вкладки «Тестові події»
 // Поки секретів немає, відповідаємо 503 — WayForPay повторює сповіщення до 4 діб,
 // тому оплати не губляться.
+//
+// Прив'язка (service binding) у налаштуваннях того самого проєкту Pages, лише production:
+//   REESTR_PAYS           — внутрішній реєстр оплат; без неї все працює як раніше
 const PIXEL_ID = "1357557515478741";
 const GRAPH = "https://graph.facebook.com/v25.0";
 const SITE = "https://radlinsky.com.ua";
@@ -255,6 +258,24 @@ async function sendBuyerEmail(to, name, env, fromName, msg) {
   return { ok: r.ok, status: r.status, text: (await r.text()).slice(0, 300) };
 }
 
+/* ---------- внутрішній реєстр оплат ---------- */
+// Підтверджена оплата одразу йде в реєстр. Викликається через waitUntil і ніколи не кидає помилок: збій реєстру не впливає
+// ні на відповідь WayForPay, ні на подію Meta, ні на лист покупцю. Не дійшло — ту саму оплату (за номером) підбере збір листів.
+// Передаємо лише потрібне: без картки, банку й токенів. У журнал — тільки номер і результат, без імен, телефонів і пошти.
+const REESTR_FIELDS = ["transactionStatus", "orderReference", "amount", "currency", "createdDate", "processingDate", "clientName", "phone", "email"];
+export async function sendToReestr(d, env) {
+  if (!env.REESTR_PAYS) return;
+  try {
+    const pay = {};
+    for (const k of REESTR_FIELDS) pay[k] = d[k] == null ? "" : String(d[k]);
+    pay.products = (Array.isArray(d.products) ? d.products : []).slice(0, 20).map(p => ({ name: String((p && p.name) || ""), price: String((p && p.price) ?? "") }));
+    const r = await env.REESTR_PAYS.add(pay);
+    console.log("wfp: реєстр", d.orderReference, r.ok ? (r.added ? "→ додано" : "→ вже був") : "→ не прийнято: " + r.error);
+  } catch (e) {
+    console.log("wfp: реєстр не відповів", d.orderReference, e && e.name);   // текст помилки не пишемо: у ньому можуть бути дані
+  }
+}
+
 /* ---------- обробники ---------- */
 export async function onRequestGet({ request, env }) {
   // Самоперевірка: заголовок X-Selftest = секрет SELFTEST_KEY. Шле в Meta подію
@@ -308,6 +329,12 @@ export async function onRequestGet({ request, env }) {
     return Response.json({ emailtest: true, to: custom ? "X-Test-To" : "SENDER_EMAIL", tried, status: m.status, ok: m.ok, response: m.text,
       buyer_email_on: env.BUYER_EMAIL_ON === "1" }, { headers: { "Cache-Control": "no-store" } });
   }
+  if (st && env.SELFTEST_KEY && st === env.SELFTEST_KEY && check === "reestr") {
+    // Чи доходить сайт до реєстру оплат: нічого не записує.
+    let ok = false, error = env.REESTR_PAYS ? null : "немає прив'язки REESTR_PAYS";
+    if (!error) try { ok = (await env.REESTR_PAYS.ping()).ok === true; } catch (e) { error = String(e && e.message).slice(0, 200); }
+    return Response.json({ reestr: ok, error }, { status: ok ? 200 : 503, headers: { "Cache-Control": "no-store" } });
+  }
   if (st && env.SELFTEST_KEY && st === env.SELFTEST_KEY && env.META_CAPI_TOKEN) {
     const ev = await buildEvent({ orderReference: "SELFTEST-" + Date.now(), amount: 1, currency: "UAH",
       email: "selftest@example.com", products: [{ name: "Самоперевірка вебхука" }] });
@@ -322,11 +349,11 @@ export async function onRequestGet({ request, env }) {
     configured: { WFP_SECRET_KEY: !!env.WFP_SECRET_KEY, META_CAPI_TOKEN: !!env.META_CAPI_TOKEN,
                   META_TEST_EVENT_CODE: !!env.META_TEST_EVENT_CODE,
                   SENDPULSE: !!(env.SENDPULSE_API_KEY || env.SENDPULSE_ID), SENDER_EMAIL: !!env.SENDER_EMAIL,
-                  BUYER_EMAIL_ON: env.BUYER_EMAIL_ON === "1" },
+                  BUYER_EMAIL_ON: env.BUYER_EMAIL_ON === "1", REESTR_PAYS: !!env.REESTR_PAYS },
   }, { headers: { "Cache-Control": "no-store" } });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.WFP_SECRET_KEY || !env.META_CAPI_TOKEN) {
     console.log("wfp: секрети не задано, 503 (WayForPay повторить)");
     return new Response("not configured", { status: 503 });
@@ -341,6 +368,8 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (data.transactionStatus === "Approved") {
+    waitUntil(sendToReestr(data, env));   // паралельно; відповідь WayForPay на реєстр не чекає
+
     const res = await sendToMeta(await buildEvent(data), env);
     console.log("wfp: Purchase", data.orderReference, data.amount, data.currency,
                 "→ meta", res.status, res.fallback ? "(system_generated)" : "", res.ok ? "" : res.text.slice(0, 300));
