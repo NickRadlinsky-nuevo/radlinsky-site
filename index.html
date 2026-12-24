@@ -365,21 +365,18 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 
 <section id="online" style="padding-top:20px"><div class="wrap">
   <div class="on gb lit ru">
-    <div class="on-tx"><span class="eb" data-bf="eyebrow">Акцію продовжено до 6 грудня</span><h2 style="margin-top:18px">«Художня реставрація зубів» з проф. Сергієм Радлінським</h2><p data-bf="text">Оновлений онлайн-курс: 26 лекцій і майстер-класів, 60 годин відео, з них 25 годин нових лекцій 2026 року. До 6 грудня включно — 3 890 грн замість 8 000 (−51%).</p>
+    <div class="on-tx"><span class="eb" data-bf="eyebrow">Онлайн-курс · знижка 25%</span><h2 style="margin-top:18px">«Художня реставрація зубів» з проф. Сергієм Радлінським</h2><p data-bf="text">Оновлений онлайн-курс: 26 лекцій і майстер-класів, 60 годин відео, з них 25 годин нових лекцій 2026 року. 5&nbsp;999&nbsp;грн замість 8&nbsp;000 (−25%).</p>
       <div class="feats"><div><span class="n g">60</span><span class="l">годин навчання</span></div><div><span class="n g">26</span><span class="l">лекцій та МК</span></div><div><span class="n g">30</span><span class="l">балів БПР</span></div></div>
-      <div class="price"><span class="new" data-bf="new">3 890 ₴</span><span class="old" data-bf="old2">8 000 ₴</span><span class="sale" data-bf="until">до 6 грудня</span><a class="btn btn-g" href="kurs-online.html">Купити курс</a></div>
+      <div class="price"><span class="new" data-bf="new">5 999 ₴</span><span class="old" data-bf="old2">8 000 ₴</span><span class="sale" data-bf="until">−25%</span><a class="btn btn-g" href="kurs-online.html">Купити курс</a></div>
     </div>
     <div class="on-img"><img src="img/home-online-lecture.webp" alt="Сергій Радлінський читає лекцію" width="1280" height="924" loading="lazy" decoding="async"></div>
   </div>
 </div></section>
 
-<script>/* акція онлайн-курсу: nov (до 6.12) → dec (1–31.12) → full (з 1.01.2027); ?mode=nov|dec|full для перевірки */
-(function(){var q=new URLSearchParams(location.search),now=Date.now(),N=Date.parse('2026-12-06T21:59:59Z'),D=Date.parse('2026-12-31T21:59:59Z');
-var m=q.get('mode')||(now<=N?'nov':now<=D?'dec':'full');if(m==='nov')return;
-var base='Оновлений онлайн-курс: 26 лекцій і майстер-класів, 60 годин відео, з них 25 годин нових лекцій 2026 року.';
-var S={dec:{label:'До кінця року — 30 балів БПР за 2026 рік',price:'4 990 грн',old:'8 000 грн',eyebrow:'До кінця року — 30 балів БПР за 2026 рік',text:base+' До 31 грудня — 4 990 грн замість 8 000, сертифікат і бали за 2026 рік.',new:'4 990 ₴',old2:'8 000 ₴',until:'до 31 грудня'},
-full:{label:'Онлайн-курс · доступ одразу після оплати',price:'8 000 грн',old:'',eyebrow:'Онлайн майстер-курс',text:base,new:'8 000 ₴',old2:'',until:''}}[m];if(!S)return;
-document.querySelectorAll('[data-bf]').forEach(function(e){var v=S[e.getAttribute('data-bf')];if(v===undefined)return;e.textContent=v;if(v==='')e.style.display='none'});})();
+<script>/* онлайн-курс: у розмітці ціна з 1.01.2027 (5 999 замість 8 000, −25%), до 31.12.2026 включно показуємо грудневу; ?mode=dec|full для перевірки */
+(function(){var m=new URLSearchParams(location.search).get('mode')||(Date.now()<=Date.parse('2026-12-31T21:59:59Z')?'dec':'full');if(m!=='dec')return;
+var S={eyebrow:'До кінця року — 30 балів БПР за 2026 рік',text:'Оновлений онлайн-курс: 26 лекцій і майстер-класів, 60 годин відео, з них 25 годин нових лекцій 2026 року. До 31 грудня — 4 990 грн замість 8 000, сертифікат і бали за 2026 рік.',new:'4 990 ₴',old2:'8 000 ₴',until:'до 31 грудня'};
+document.querySelectorAll('[data-bf]').forEach(function(e){var v=S[e.getAttribute('data-bf')];if(v!==undefined)e.textContent=v});})();
 </script>
 
 <section id="mission"><div class="wrap mi">

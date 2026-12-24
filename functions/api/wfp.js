@@ -158,7 +158,7 @@ async function sendToMeta(event, env, forceTestCode) {
 // Адреса відправника — секрет SENDER_EMAIL (у коді її немає). Має бути активним відправником у SendPulse.
 const FROM_NAME = "Навчальний центр «Аполлонія»";
 const CABINET_URL = SITE + "/kurs/kabinet/";
-const COURSE_AMOUNTS = new Set([3890, 4990, 8000]);
+const COURSE_AMOUNTS = new Set([3890, 4990, 5999, 8000]);
 const ASK = ["прізвище", "ім'я", "по батькові", "номер телефону", "емейл", "дату народження", "освіту", "місце роботи"];
 
 // Лист із кабінетом — лише за онлайн-курс Радлінського.
