@@ -260,7 +260,8 @@ if(c&&en&&'IntersectionObserver' in window){
 <script>
 (function(){
   var END=Date.parse('2026-12-31T21:59:59Z');
-  if(Date.now()>END){[].forEach.call(document.querySelectorAll('[data-pay]'),function(b){b.removeAttribute('href');b.textContent='Акцію завершено';b.style.opacity='.5';b.style.pointerEvents='none'})}
+  if(Date.now()>END){[].forEach.call(document.querySelectorAll('[data-pay]'),function(b){b.removeAttribute('href');b.textContent='Акцію завершено';b.style.opacity='.5';b.style.pointerEvents='none'});
+    var k=document.querySelector('.also');if(k)k.remove()} // комплект 7 МК теж завершено
   var t=document.querySelector('[data-timer]');
   function pad(n){return (n<10?'0':'')+n}
   function tick(){ if(!t) return; var left=END-Date.now(); if(left<=0){t.style.display='none';return}
