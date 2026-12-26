@@ -128,6 +128,11 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    .galc{display:grid;grid-template-columns:1fr 1fr;gap:20px 18px;margin-top:24px;align-items:start}
+    .galc figure{margin:0;display:flex;flex-direction:column}
+    .galc img{width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:var(--porcelain)}
+    .galc figcaption{font-size:.82rem;color:var(--ink-faint);line-height:1.5;margin-top:9px}
+    @media(max-width:560px){.galc{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
