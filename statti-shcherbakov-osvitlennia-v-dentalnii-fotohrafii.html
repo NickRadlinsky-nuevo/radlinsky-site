@@ -136,6 +136,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -209,7 +212,7 @@ fbq('track', 'PageView');
 <p>Перший рівень — кільцевий спалах (фото 1). Найпростіший і незамисловатий варіант освітлення в макрозйомці. За рахунок того, що імпульсні лампи кільцевого спалаху розташовуються навколо передньої лінзи об'єктива у формі кола, це дозволяє отримувати добре заповнення світлом при будь-якому, навіть найбільшому масштабі зйомки.</p>
 
 <div class="gal">
-  <figure><img class="aimg" src="images/sherb15-001.jpg" width="286" height="348" loading="lazy" alt="Кільцевий спалах на камері"></figure>
+  <figure><img class="aimg mala" src="images/sherb15-001.jpg" width="286" height="348" loading="lazy" alt="Кільцевий спалах на камері"></figure>
 </div>
 <p class="cap">Фото 1. Кільцевий спалах на камері.</p>
 

@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -237,7 +240,7 @@ fbq('track', 'PageView');
 <li>яскраві кольори насадок</li>
 </ul>
 <div class="gal">
-  <figure><img class="aimg" src="images/ivan72-005.jpg" width="144" height="143" loading="lazy" alt="Насадки ЕфЕсАй / FSI"></figure>
+  <figure><img class="aimg mala" src="images/ivan72-005.jpg" width="144" height="143" loading="lazy" alt="Насадки ЕфЕсАй / FSI"></figure>
 </div>
 <h3>Насадки ЕфЕсАй / FSI</h3>
 <ul class="tech">
@@ -247,7 +250,7 @@ fbq('track', 'PageView');
 <li>ідеальні для над'ясенного чищення в усіх ділянках</li>
 </ul>
 <div class="gal">
-  <figure><img class="aimg" src="images/ivan72-006.jpg" width="145" height="142" loading="lazy" alt="Насадки ЕсЕлАй-Слімлайн / SLI-Slimline"></figure>
+  <figure><img class="aimg mala" src="images/ivan72-006.jpg" width="145" height="142" loading="lazy" alt="Насадки ЕсЕлАй-Слімлайн / SLI-Slimline"></figure>
 </div>
 <h3>Насадки ЕсЕлАй-Слімлайн / SLI-Slimline</h3>
 <ul class="tech">
@@ -256,7 +259,7 @@ fbq('track', 'PageView');
 <li>зігнуті насадки L — ліва,  R — права легко адаптуються до складної анатомії кореня зуба, можливий доступ до зони фуркації у молярах</li>
 </ul>
 <div class="gal">
-  <figure><img class="aimg" src="images/ivan72-007.jpg" width="146" height="143" loading="lazy" alt="Насадки ТеЕфАй / TFI"></figure>
+  <figure><img class="aimg mala" src="images/ivan72-007.jpg" width="146" height="143" loading="lazy" alt="Насадки ТеЕфАй / TFI"></figure>
 </div>
 <h3>Насадки ТеЕфАй / TFI</h3>
 <ul class="tech">

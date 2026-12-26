@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -242,7 +245,7 @@ fbq('track', 'PageView');
 </div>
 <p class="cap">Початкова ситуація.</p>
 <div class="gal">
-  <figure><img class="aimg" src="images/nel4-007.jpg" width="232" height="322" loading="lazy" alt="Визначення кольору за шкалою відтінків перед лікуванням"></figure>
+  <figure><img class="aimg mala" src="images/nel4-007.jpg" width="232" height="322" loading="lazy" alt="Визначення кольору за шкалою відтінків перед лікуванням"></figure>
 </div>
 <h2>Лікування. Візит перший</h2>
 <p>Під інфільтраційною анестезією робоче поле ізольовано системою рабердам. Препарування зубів 12, 11, 21 зроблено в межах пломб і прилеглих каріозних дефектів. Протравлювання кислотним гелем Phospho-Jen AS (JenD), адгезивна підготовка Prime &amp; Bond Universal (Dentsply Sirona). Згідно з топографією було виконано побудову мезіальної стінки зуба 12 і мезіальної стінки зуба 21: внутрішній шар — матеріал CERAM.X Sphere TEC one (Dentsply Sirona) відтінок A2, зовнішній шар — Esthet X HD відтінок YE (Dentsply Sirona). Також відновлено зуб 11 з дисколоритом: мезіальна і дистальна стінки зуба — основна емаль виконана матеріалом CERAM.X Sphere TEC one відтінок A2, поверхнева емаль — Esthet X HD відтінок YE (Dentsply Sirona).</p>

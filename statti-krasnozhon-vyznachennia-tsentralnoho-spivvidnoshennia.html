@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -225,7 +228,7 @@ fbq('track', 'PageView');
 <p>Домагаючись контакту лише фронтальної групи зубів, на 10-15 хвилин ми отримуємо, крім рефлекторного розслаблення, ще й депрограмування м'язів — вони «забувають», в яке становище необхідно привести нижню щелепу. Важливо, щоб пристосування розташовувалося по центру зубних рядів і мало рівномірний контакт як з опорними зубами, так і з зубами-антагоністами — для усунення підвищеної активності м'язів одного з боків, що призведе до зміщення щелепи.</p>
 
 <div class="gal single">
-  <figure><img class="aimg" src="images/kras4-005.jpg" width="185" height="347" loading="lazy" alt="Фронтальний депрограматор — схема депрограмування м'язів"></figure>
+  <figure><img class="aimg mala" src="images/kras4-005.jpg" width="185" height="347" loading="lazy" alt="Фронтальний депрограматор — схема депрограмування м'язів"></figure>
 </div>
 
 <h3>Слайдинг</h3>

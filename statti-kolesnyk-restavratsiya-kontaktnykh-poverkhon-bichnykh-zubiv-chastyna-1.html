@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -242,7 +245,7 @@ fbq('track', 'PageView');
 <p>Потім ішов етап відновлення зуба 24. У під'ясенній зоні матрицю адаптували за допомогою ПТФЕ стрічки, після фіксації кільця зроблені додаткова адаптація матриці ПТФЕ стрічкою і відновлення зуба за тією ж схемою.</p>
 <p>Після реставрації зуба 24 поверхня трохи доопрацьована малими дисками із синім маркуванням фірми ТОР ВМ.</p>
 <div class="gal g3">
-  <figure><img class="aimg" src="images/kol2-014.jpg" width="285" height="310" loading="lazy" alt="Відновлення зуба 24 у під'ясенній зоні за допомогою ПТФЕ стрічки"></figure>
+  <figure><img class="aimg mala" src="images/kol2-014.jpg" width="285" height="310" loading="lazy" alt="Відновлення зуба 24 у під'ясенній зоні за допомогою ПТФЕ стрічки"></figure>
 </div>
 <p>Далі зроблено адаптацію матриці до зуба 25 дерев'яним клином та індивідуалізованим кільцем. Зверніть увагу: матриці нікуди дітися, і вона згинається під задану кільцем форму.</p>
 <p>Перевагою дерев'яного клина перед пластиковим є те, що його після розклинювання зубів легко можна обламати, якщо він заважає встановленню кільця в необхідній позиції.</p>

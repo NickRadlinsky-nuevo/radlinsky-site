@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -243,7 +246,7 @@ fbq('track', 'PageView');
 <p>Якщо говорити про <strong>методику відновлення тимчасових зубів стандартними коронками</strong>, то вона виконується досить просто і набагато швидше, ніж відновлення дефектів твердих тканин зубів іншими способами. Для її виконання необхідні: набір стандартних коронок, бори для препарування, крампонні щипці.</p>
 
 <div class="gal">
-  <figure><img class="aimg" src="images/bkr19-010.jpg" width="269" height="274" loading="lazy" alt="Набір стандартних сталевих коронок"></figure>
+  <figure><img class="aimg mala" src="images/bkr19-010.jpg" width="269" height="274" loading="lazy" alt="Набір стандартних сталевих коронок"></figure>
 </div>
 
 <p>Методика має кілька етапів:</p>

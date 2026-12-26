@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -277,7 +280,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Олена Шокало (м. Тернопіль)</h3>
 <p class="cap">Володарка Гран-прі конкурсу.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-013.jpg" width="241" height="170" loading="lazy" alt="Команда лікаря Олена Шокало на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-013.jpg" width="241" height="170" loading="lazy" alt="Команда лікаря Олена Шокало на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-014.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -298,7 +301,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Максим Скрипник (м. Полтава)</h3>
 <p class="cap">Перше місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-028.jpg" width="242" height="170" loading="lazy" alt="Команда лікаря Максим Скрипник на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-028.jpg" width="242" height="170" loading="lazy" alt="Команда лікаря Максим Скрипник на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-029.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -319,7 +322,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Леонід Косенко (м. Херсон)</h3>
 <p class="cap">Перше місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-043.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Леонід Косенко на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-043.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Леонід Косенко на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-044.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -340,7 +343,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Анна Завадська (м. Харків)</h3>
 <p class="cap">Друге місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-058.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Анна Завадська на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-058.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Анна Завадська на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-059.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -361,7 +364,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Іван Шелефонтюк (м. Івано-Франківськ)</h3>
 <p class="cap">Друге місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-073.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Іван Шелефонтюк на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-073.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Іван Шелефонтюк на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-074.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -382,7 +385,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Ілона Ставнича (м. Кропивницький)</h3>
 <p class="cap">Третє місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-088.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Ілона Ставнича на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-088.jpg" width="241" height="169" loading="lazy" alt="Команда лікаря Ілона Ставнича на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-089.jpg" width="224" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -403,7 +406,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Єлизавета Бушинська (м. Кривий Ріг)</h3>
 <p class="cap">Третє місце і приз глядацьких симпатій.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-103.jpg" width="242" height="169" loading="lazy" alt="Команда лікаря Єлизавета Бушинська на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-103.jpg" width="242" height="169" loading="lazy" alt="Команда лікаря Єлизавета Бушинська на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-104.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>
@@ -424,7 +427,7 @@ fbq('track', 'PageView');
 <h3>Лікар — Софія Муравська (м. Кривий Ріг)</h3>
 <p class="cap">Третє місце.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/skr2-118.jpg" width="242" height="170" loading="lazy" alt="Команда лікаря Софія Муравська на конкурсі"></figure>
+  <figure><img class="aimg mala" src="images/skr2-118.jpg" width="242" height="170" loading="lazy" alt="Команда лікаря Софія Муравська на конкурсі"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/skr2-119.jpg" width="225" height="119" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>

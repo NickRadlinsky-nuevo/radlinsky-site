@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -291,7 +294,7 @@ fbq('track', 'PageView');
 
 <h3>Лікар Андрій Іваник (м. Кропивницький)</h3>
 <div class="gal">
-  <figure><img class="aimg" src="images/maister25-027.jpg" width="117" height="150" loading="lazy" alt="Команда лікаря Андрій Іваник на конкурсі «Шлях у світ майстерності»"></figure>
+  <figure><img class="aimg mala" src="images/maister25-027.jpg" width="117" height="150" loading="lazy" alt="Команда лікаря Андрій Іваник на конкурсі «Шлях у світ майстерності»"></figure>
 </div>
 <div class="galc">
   <figure><img class="aimg" src="images/maister25-028.jpg" width="306" height="256" loading="lazy" alt="До реставрації."><figcaption>До реставрації.</figcaption></figure>

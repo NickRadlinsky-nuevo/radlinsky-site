@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -191,7 +194,7 @@ fbq('track', 'PageView');
 <div class="gal"><figure><img class="aimg" src="images/klin70-001.jpg" width="752" height="485" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
 <div class="gal"><figure><img class="aimg" src="images/klin70-002.jpg" width="517" height="440" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
 <div class="gal"><figure><img class="aimg" src="images/klin70-003.jpg" width="344" height="440" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
-<div class="gal"><figure><img class="aimg" src="images/klin70-004.jpg" width="286" height="440" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
+<div class="gal"><figure><img class="aimg mala" src="images/klin70-004.jpg" width="286" height="440" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
 <div class="gal"><figure><img class="aimg" src="images/klin70-005.jpg" width="764" height="443" loading="lazy" alt="Стоматологічна клініка 3D"></figure></div>
 <p class="cap">Стоматологічна клініка 3D.</p>
 <blockquote class="pull">Сьогодні успіх стоматологічної клініки визначається не тільки професіоналізмом персоналу та рівнем технічного оснащення, але й тим враженням, яке клініка викликає у пацієнта</blockquote>

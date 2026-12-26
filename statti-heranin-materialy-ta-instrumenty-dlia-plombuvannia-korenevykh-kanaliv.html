@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -355,7 +358,7 @@ fbq('track', 'PageView');
 <p><b>Техніка одного штифта.</b> Цей метод пломбування кореневих каналів передбачає ідеальну відповідність штифта підготованому каналу. При пломбуванні штифт з нанесеним силером вводиться в кореневий канал до отримання щільного контакту в апікальній зоні (фото 4). Методика досить проста, але має ряд недоліків, зокрема, після обробки кореневі канали не мають округлої форми в поперечному перерізі, за винятком апікальної зони (2-3 мм). Метод дозволяє отримати коректну адаптацію лише в апікальній частині каналу [46, 47].</p>
 
 <div class="gal single">
-  <figure><img class="aimg" src="images/geran163-009.jpg" width="290" height="427" loading="lazy" alt="Моноштифтова техніка"></figure>
+  <figure><img class="aimg mala" src="images/geran163-009.jpg" width="290" height="427" loading="lazy" alt="Моноштифтова техніка"></figure>
 </div>
 <p class="cap">Фото 4. Моноштифтова техніка.</p>
 

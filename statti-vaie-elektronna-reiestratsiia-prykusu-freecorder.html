@@ -157,6 +157,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -190,7 +193,7 @@ fbq('track', 'PageView');
       <div class="art-body">
 <p class="intro">Автоматизовані системи CAD/CAM уже зарекомендували себе в протезуванні, ортодонтії та функціональній діагностиці. Для того, щоб виготовити високоякісний динамічний протез, все-таки необхідні сучасні методи вимірювань, які враховують рухи скронево-нижньощелепного суглоба (СНЩС). Про те, які технології дозволяють це зробити, розповідає двічі доктор наук Штефан Вайе – директор-співзасновник групи компаній DDI-Group, яка спільно з компанією Orangedental пропонує для клінік та лабораторій систему реєстрації Freecorder®BlueFox.</p>
 <div class="gal g1">
-  <figure><img class="aimg" src="images/gof-001.jpg" width="246" height="288" loading="lazy" alt="Двічі доктор наук Штефан Вайе, директор-співзасновник групи компаній DDI-Group."></figure>
+  <figure><img class="aimg mala" src="images/gof-001.jpg" width="246" height="288" loading="lazy" alt="Двічі доктор наук Штефан Вайе, директор-співзасновник групи компаній DDI-Group."></figure>
 </div>
 <p class="q">– Система реєстрації Freecorder®BlueFox – це 4D-пристрій відеозапису для встановлення специфічних для пацієнта рухів щелепами та реєстрації позицій суглобів. Пане докторе, чому точне визначення цих даних таке важливе?</p>
 <p class="a">– Якщо ці дані не будуть встановлені, то протез чи ортодонтичні лікувальні пристрої виготовляються на базі середніх значень, виходячи лише із статистичної ситуації та не зважаючи на динаміку. Це призводить до неправильного змикання та до аномалії прикусу, що позначається на поставі.</p>

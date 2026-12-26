@@ -158,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -250,7 +253,7 @@ fbq('track', 'PageView');
   <figure><img class="aimg" src="images/laz4-007.jpg" width="214" height="139" loading="lazy" alt="Корені III типу"></figure>
 </div></td></tr>
 <tr><th>IV ТИП — корені з руйнуванням біфуркації</th><td><div class="gal">
-  <figure><img class="aimg" src="images/laz4-008.jpg" width="216" height="139" loading="lazy" alt="Корені IV типу"></figure>
+  <figure><img class="aimg mala" src="images/laz4-008.jpg" width="216" height="139" loading="lazy" alt="Корені IV типу"></figure>
 </div></td></tr>
 </tbody>
 </table>
@@ -296,16 +299,16 @@ fbq('track', 'PageView');
 <caption>Схема 1. Штифтові конструкції</caption>
 <tbody>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-009.jpg" width="99" height="227" loading="lazy" alt="Індивідуальні металеві вкладки"></figure>
+  <figure><img class="aimg mala" src="images/laz4-009.jpg" width="99" height="227" loading="lazy" alt="Індивідуальні металеві вкладки"></figure>
 </div><br>ЖОРСТКІ · АКТИВНІ<br>Індивідуальні металеві вкладки</th><td>Не мають мікроретенційного зв'язку з дентином, мають ефект розколювання; при невідповідності конгруентності вкладки до стінки кореня можуть викликати неповні фрактури стінки каналу; вимагають наявності над'ясенної частини не менше 2 мм; рекомендуються при протезуванні жорсткими непрозорими каркасними коронками.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-010.jpg" width="103" height="231" loading="lazy" alt="Стандартні анкерні штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-010.jpg" width="103" height="231" loading="lazy" alt="Стандартні анкерні штифти"></figure>
 </div><br>ЖОРСТКІ · АКТИВНІ<br>Стандартні анкерні штифти</th><td>Фізико-механічні параметри відрізняються від властивостей дентину кореня; незадовільні естетичні можливості реставрації; не мають адгезії з дентином кореня — вимагають точного розрахунку глибини занурення, діаметру і форми для ретенції; концентрують напругу в апікальній третині і на кожному перетині та без поглинання передають на періодонт.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-011.jpg" width="105" height="244" loading="lazy" alt="Стандартні пасивні металеві штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-011.jpg" width="105" height="244" loading="lazy" alt="Стандартні пасивні металеві штифти"></figure>
 </div><br>ЖОРСТКІ · ПАСИВНІ<br>Стандартні пасивні металеві штифти</th><td>Фізико-механічні параметри відрізняються від властивостей дентину кореня; незадовільні естетичні можливості реставрації; можна застосовувати лише в каналах стандартного перерізу; великий обсяг цементу для фіксування може призводити до розцементування; м'якший розподіл напруги на стінки кореневого каналу, що збільшується до апікальної третини.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-012.jpg" width="96" height="230" loading="lazy" alt="Стандартні скловолоконні штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-012.jpg" width="96" height="230" loading="lazy" alt="Стандартні скловолоконні штифти"></figure>
 </div><br>ЕЛАСТИЧНІ · ПАСИВНІ<br>Стандартні скловолоконні штифти та індивідуальні армовані композитні вкладки</th><td>Відсутність корозії; фізико-механічні параметри близькі до параметрів тканин зуба; фіксуються в адгезивній техніці з одержанням мікромеханічного зв'язку; рівномірно розподіляють жувальний тиск на періодонт.</td></tr>
 </tbody>
 </table>
