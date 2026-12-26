@@ -1,3 +1,4 @@
+import PAGE from "./page.js";
 // Замок на весь проєкт kurs-kabinet: спільний пароль у секреті KABINET_PASS,
 // cookie на 30 днів, підпис cookie залежить від пароля (зміна пароля = усі виходять).
 const BASE = "/kurs/kabinet";   // "" для субдомену, "/kurs/kabinet" для шляху на основному сайті
@@ -40,11 +41,11 @@ button{width:100%;margin-top:14px;padding:15px 16px;border:0;border-radius:10px;
 <a href="https://radlinsky.com.ua"><img class="logo" src="/img/logo-full-gold.png" alt="Аполлонія"></a>
 <h1>Кабінет онлайн-курсу<br>«Художня реставрація зубів»</h1>
 <p>Введіть пароль, який ви отримали після оплати.</p>
-<form method="post" action="${BASE}/login" autocomplete="off">
+<form method="post" action="${BASE}/login">
 <label for="p">Пароль</label>
-<input id="p" name="pass" type="password" required autofocus autocapitalize="off" autocorrect="off" spellcheck="false">
+<input id="p" name="pass" type="password" autocomplete="current-password" required autofocus autocapitalize="off" autocorrect="off" spellcheck="false">
 <button type="submit">Увійти</button>
-${error ? `<div class="err">${error}</div>` : ""}
+${error ? `<div class="err" role="alert">${error}</div>` : ""}
 </form>
 <div class="foot">Немає пароля або він не підходить? Напишіть на <a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></div>
 </main></body></html>`;
@@ -61,6 +62,9 @@ export async function onRequest({ request, env, next }) {
 
   // публічні файли для сторінки входу
   if (url.pathname === "/favicon.ico" || url.pathname === "/img/logo-full-gold.png" || url.pathname === "/robots.txt") return next();
+
+  // cookie діє лише на адреси зі скісною рискою в кінці: без неї людина, яка вже увійшла, знову бачила б форму
+  if (BASE && url.pathname === BASE) return Response.redirect(new URL(BASE + "/", url).toString(), 302);
 
   if (url.pathname === BASE + "/logout") {
     return new Response(null, { status: 303, headers: { Location: BASE + "/", "Set-Cookie": `${COOKIE}=; Path=${BASE}/; Max-Age=0; Secure; HttpOnly; SameSite=Lax` } });
@@ -81,7 +85,9 @@ export async function onRequest({ request, env, next }) {
   }
 
   if (cookieOf(request) === good) {
-    const res = await next();
+    if (url.pathname === BASE + "/login") return new Response(null, { status: 303, headers: { Location: BASE + "/", "Cache-Control": "no-store" } });
+    const own = PAGE && (url.pathname === BASE + "/" || url.pathname === BASE + "/index.html");
+    const res = own ? new Response(PAGE, { headers: { "Content-Type": "text/html; charset=utf-8" } }) : await next();
     const h = new Headers(res.headers);
     h.set("Cache-Control", "private, no-store");
     h.set("X-Robots-Tag", "noindex, nofollow");
