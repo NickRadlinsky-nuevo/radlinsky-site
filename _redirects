@@ -16,3 +16,7 @@
 /kurs-restavratsiya.html                /#schedule  302
 /kurs-armuvannya                        /#schedule  302
 /kurs-armuvannya.html                   /#schedule  302
+
+# ── СЛУЖБОВЕ ────────────────────────────────────────────────────
+# Робочі інструкції, шаблони листів і перевірки: у репозиторії потрібні, відвідувачам ні.
+/_templates/*  /  302
