@@ -3,7 +3,7 @@
 // покупець бачить «Дякуємо», піксель шле Purchase.
 // orderReference передається як ?o=… — це спільний event_id для пікселя і Conversions API.
 const FAILED = new Set(["Declined", "Expired", "Refunded", "Voided"]);
-const LANDINGS = new Set(["kurs-online", "summer-sale"]);
+const LANDINGS = { "kurs-online": "/kurs-online", "vebinary-2026": "/vebinary-2026", "mk4": "/mk-na-vybir", "summer-sale": "/summer-sale" };
 
 export async function onRequest({ request, next }) {
   if (request.method !== "POST") return next();
@@ -24,7 +24,7 @@ export async function onRequest({ request, next }) {
   // Оплата не пройшла — подяку не показуємо і Purchase не шлемо.
   if (FAILED.has(status)) {
     const p = url.searchParams.get("p");
-    const back = LANDINGS.has(p) ? `/${p}?pay=failed` : "/";
+    const back = Object.hasOwn(LANDINGS, p) ? LANDINGS[p] + "?pay=failed" : "/";
     return Response.redirect(new URL(back, url.origin).toString(), 303);
   }
 

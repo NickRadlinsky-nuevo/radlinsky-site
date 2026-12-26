@@ -153,6 +153,11 @@ async function sendToMeta(event, env, forceTestCode) {
   return res;
 }
 
+// Чи є сенс повторювати: збій сервера, ліміт запитів або позначка самої Meta, що помилка тимчасова.
+export function metaMayRecover(res) {
+  return res.status >= 500 || res.status === 429 || /"is_transient"\s*:\s*true/.test(res.text);
+}
+
 /* ---------- лист покупцю (SendPulse) ---------- */
 // Вимкнено, доки секрет BUYER_EMAIL_ON не дорівнює "1".
 // Адреса відправника — секрет SENDER_EMAIL (у коді її немає). Має бути активним відправником у SendPulse.
@@ -373,8 +378,11 @@ export async function onRequestPost({ request, env, waitUntil }) {
     const res = await sendToMeta(await buildEvent(data), env);
     console.log("wfp: Purchase", data.orderReference, data.amount, data.currency,
                 "→ meta", res.status, res.fallback ? "(system_generated)" : "", res.ok ? "" : res.text.slice(0, 300));
-    // Meta не прийняла — не підтверджуємо, WayForPay надішле ще раз (дублікати Meta зіллє за event_id).
-    if (!res.ok) return new Response("meta error", { status: 502 });
+    // Тимчасовий збій Meta — не підтверджуємо, WayForPay надішле ще раз (дублікати Meta зіллє за event_id).
+    // Остаточна відмова (прострочений токен, відхилена подія) повтором не лікується: статистику втрачаємо,
+    // але покупець заплатив і має отримати лист із доступом зараз, тож ідемо далі.
+    if (!res.ok && metaMayRecover(res)) return new Response("meta error", { status: 502 });
+    if (!res.ok) console.log("wfp: УВАГА Meta відмовила остаточно, перевірте META_CAPI_TOKEN; лист покупцю йде далі", data.orderReference);
 
     // Будова сповіщення без особистих даних — щоб бачити, за чим відрізняти курс від інших товарів.
     const prods = Array.isArray(data.products) ? data.products.map(p => p && p.name) : null;
