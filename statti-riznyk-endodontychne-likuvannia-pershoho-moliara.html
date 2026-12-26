@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/riznyk4-009.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Ендодонтичне лікування першого моляра нижньої щелепи з варіативною морфологією","author":{"@type":"Person","name":"Yuriy Riznyk"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-riznyk-endodontychne-likuvannia-pershoho-moliara"}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Ендодонтичне лікування першого моляра нижньої щелепи з варіативною морфологією","author":{"@type":"Person","name":"Yuriy Riznyk"},"image":"https://radlinsky.com.ua/images/riznyk4-009.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-riznyk-endodontychne-likuvannia-pershoho-moliara"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -208,7 +212,7 @@ fbq('track', 'PageView');
 
 <p>Насправді морфологія першого нижньощелепового моляра може бути досить складною. За даними досліджень, третій канал у медіальному корені зустрічається від 1% до 18% випадків.<sup>6-13</sup> Також було заявлено про випадок з чотирма кореневими каналами у медіальному корені першого нижньощелепового моляра.<sup>14</sup> У більшості випадків вічко медіального серединного (ММ) каналу приховане у борозні між медіальним язиковим (ML) та медіальним щічним (MB) каналами, тому виникає необхідність обережного препарування цієї ділянки для його виявлення.</p>
 
-<p>ММ канал може бути незалежним, з окремим апікальним отвором або з'єднуватися з MB або ML каналом,<sup>1,8</sup> а діаметр додаткового каналу зазвичай менший.<sup>15</sup> Згідно з дослідженнями, об'єднання трьох каналів в одному апікальному отворі є поширенішим анатомічним варіантом у порівнянні з випадками, коли кореневі канали закінчувалися трьома окремими апікальними отворами.<sup>16</sup> При дослідженні морфології медіального кореня найчастіше виявлявся тип IV класифікації Vertucci — 52,3% та тип ІІ — 35% випадків. У дистальному корені найчастіше виявлявся тип І — 62,7%, тип ІІ — 14,5% та тип ІV — 12,4%.<sup>12</sup> Повідомлялося також про випадки, в яких три кореневі канали були розташовані у дистальному корені.<sup>17,18</sup></p>
+<p>ММ канал може бути незалежним, з окремим апікальним отвором або з'єднуватися з MB або ML каналом,<sup>1,8</sup> а діаметр додаткового каналу зазвичай менший.<sup>15</sup> Згідно з дослідженнями, об'єднання трьох каналів в одному апікальному отворі є поширенішим анатомічним варіантом у порівнянні з випадками, коли кореневі канали закінчувалися трьома окремими апікальними отворами.<sup>16</sup> При дослідженні морфології медіального кореня найчастіше виявлявся тип IV класифікації Vertucci — 52,3% та тип ІІ — 35% випадків. У дистальному корені найчастіше виявлявся тип І — 62,7%, тип ІІ — 14,5% та тип IV — 12,4%.<sup>12</sup> Повідомлялося також про випадки, в яких три кореневі канали були розташовані у дистальному корені.<sup>17,18</sup></p>
 
 <h2>Класифікації морфології кореневих каналів</h2>
 
@@ -241,9 +245,9 @@ fbq('track', 'PageView');
 
 <p>Пацієнтові зроблене провідникове знеболення розчином убістезину форте з 1:100000 епінефрину (3M ESPE), накладено рабердам. Виконано антисептичне очищення зуба, некроектомію та створено доступ до вічок кореневих каналів за допомогою кулястих борів на довгій ніжці, конусних борів з безпечною заокругленою верхівкою та ультразвукових насадок Start-X (Dentsply, Maillefer). Пульпову камеру антисептично опрацьовано 6% розчином гіпохлориту натрію.</p>
 
-<p>Дослідження дна пульпової камери проведено за допомогою ендодонтичного зонда DG-16 (Hu-Friedy) під оптичним збільшенням. У медіальному та дистальному коренях було по 2 кореневі канали. У той же час було виявлено борозенку між МВ і МL каналами. Вічко ММ каналу знайдено після препарування перешийка ультразвуковою насадкою №2 Start-X (Dentsply, Maillefer). Пульпову камеру виповнили 6% розчином гіпохлориту натрію.</p>
+<p>Дослідження дна пульпової камери проведено за допомогою ендодонтичного зонда DG-16 (Hu-Friedy) під оптичним збільшенням. У медіальному та дистальному коренях було по 2 кореневі канали. У той же час було виявлено борозенку між МВ і ML каналами. Вічко ММ каналу знайдено після препарування перешийка ультразвуковою насадкою №2 Start-X (Dentsply, Maillefer). Пульпову камеру виповнили 6% розчином гіпохлориту натрію.</p>
 
-<p>Першочергово канали пройдено K-file №08, 10 (Dentsply, Maillefer). Робочу довжину визначали апекслокатором I-pex (NSK) та підтверджували рентгенологічно. Килимову доріжку створено K-file Nitiflex №15, 20 (Dentsply, Maillefer). Кореневі канали формували ротаційними Ni-Ti інструментами, ProTaper Universal, ProTaper Next та Profile (Dentsply, Maillefer) з допомогою ендодонтичного мотора Endo Mate DT (NSK). Кореневі канали поступово опрацьовували на робочу довжину інструментом X1 системи ProTaper Next (Dentsply, Maillefer), у коронковій третині МB та МL доповнюючи інструментом SX ProTaper Universal (Dentsply, Maillefer). Апікальну третину формували інструментами розміру 25, 30/4% конусності системи Profile (Dentsply, Maillefer). Закінчували препарування ручними K-file Nitiflex №30 (Dentsply, Maillefer). При кожній зміні інструмента проводилася іригація 6% розчином гіпохлориту натрію та підтверджувалася прохідність К-file №10.</p>
+<p>Першочергово канали пройдено K-file №08, 10 (Dentsply, Maillefer). Робочу довжину визначали апекслокатором I-pex (NSK) та підтверджували рентгенологічно. Килимову доріжку створено K-file Nitiflex №15, 20 (Dentsply, Maillefer). Кореневі канали формували ротаційними Ni-Ti інструментами, ProTaper Universal, ProTaper Next та Profile (Dentsply, Maillefer) з допомогою ендодонтичного мотора Endo Mate DT (NSK). Кореневі канали поступово опрацьовували на робочу довжину інструментом X1 системи ProTaper Next (Dentsply, Maillefer), у коронковій третині MB та ML доповнюючи інструментом SX ProTaper Universal (Dentsply, Maillefer). Апікальну третину формували інструментами розміру 25, 30/4% конусності системи Profile (Dentsply, Maillefer). Закінчували препарування ручними K-file Nitiflex №30 (Dentsply, Maillefer). При кожній зміні інструмента проводилася іригація 6% розчином гіпохлориту натрію та підтверджувалася прохідність К-file №10.</p>
 
 <p><b>Протокол передобтураційної іригації:</b></p>
 <ol class="tech">
@@ -345,8 +349,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

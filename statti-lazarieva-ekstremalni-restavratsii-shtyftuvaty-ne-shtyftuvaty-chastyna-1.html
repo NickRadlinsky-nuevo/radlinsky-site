@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/laz4-015.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Екстремальні реставрації: штифтувати, не штифтувати. Частина 1","author":{"@type":"Person","name":"Kseniya Lazareva"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-lazarieva-ekstremalni-restavratsii-shtyftuvaty-ne-shtyftuvaty-chastyna-1"}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Екстремальні реставрації: штифтувати, не штифтувати. Частина 1","author":{"@type":"Person","name":"Kseniya Lazareva"},"image":"https://radlinsky.com.ua/images/laz4-015.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-lazarieva-ekstremalni-restavratsii-shtyftuvaty-ne-shtyftuvaty-chastyna-1"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -136,6 +136,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -158,6 +159,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -210,7 +214,7 @@ fbq('track', 'PageView');
 
 <p>Прийнято вважати, що девітальний зуб більш крихкий через втрату вологи і зміни характеристик міцності дентину. Однак багато дослідників довели, що втрата вітальності зуба не супроводжується значними змінами кількості води у його тканинах або структури колагену дентину. Проаналізувавши дослідження, побачимо, що води за об'ємом і масою у вітальних і девітальних зубах приблизно рівна кількість (середні показники вмісту води у вітальному зубі близько 12,35%, у девітальному — близько 12,10%). Однак зв'язана вода зубного ліквору у вітальних зубах завдяки гідродинамічному ефекту дає можливість тканинам протистояти навантаженню за рахунок можливості дентину розподіляти і почасти поглинати її. Також слід зазначити, що девітальні зуби апріорі відчувають істотніші навантаження у зв'язку зі зниженням пропріоцептивної чутливості.<sup>1-4</sup></p>
 
-<p>Можна з упевненістю сказати: девітальний зуб перестає бути власне органом, швидше його можна охарактеризувати як біоімплантат, який при цьому не працює в тій мірі біомеханічної міцності, в якій працює здоровий зуб. Тому так важливо максимально боротися за збереження пульпи зуба. Адже ендодонтичне лікування, і зокрема використання як іригантів гіпохлориту натрію і ентеросорбентів, таких як ЕДТА, ЦДTA, лимонної кислоти, а також гідроксиду кальцію для тимчасової обтурації кореневих каналів може негативно впливати на вміст мінерального (хелатор) або органічного (гіпохлорит натрію) субстрату кореня.<sup>11-15</sup></p>
+<p>Можна з упевненістю сказати: девітальний зуб перестає бути власне органом, швидше його можна охарактеризувати як біоімплантат, який при цьому не працює в тій мірі біомеханічної міцності, в якій працює здоровий зуб. Тому так важливо максимально боротися за збереження пульпи зуба. Адже ендодонтичне лікування, і зокрема використання як іригантів гіпохлориту натрію і ентеросорбентів, таких як ЕДТА, ЦДТА, лимонної кислоти, а також гідроксиду кальцію для тимчасової обтурації кореневих каналів може негативно впливати на вміст мінерального (хелатор) або органічного (гіпохлорит натрію) субстрату кореня.<sup>11-15</sup></p>
 
 <p>Якщо порівняти власне характеристики міцності дентину вітальних і девітальних зубів, то різниця в показниках буде несуттєвою (таблиця 1).<sup>1-4, 6-10</sup> Девітальний дентин, по суті, має фізичні властивості, ідентичні дентину вітальних зубів, але девітальний зуб тим більше ослаблений, чим більше він втратив твердих тканин, зокрема дентину. Причому найважливіші зміни в біомеханіці зуба пояснюються втратою тканини як на радикулярному, так і в коронарному рівнях, що вказує на важливість вельми консервативного підходу як при ендодонтичних, так і при відновлювальних заходах.<sup>2-4, 8</sup></p>
 
@@ -250,7 +254,7 @@ fbq('track', 'PageView');
   <figure><img class="aimg" src="images/laz4-007.jpg" width="214" height="139" loading="lazy" alt="Корені III типу"></figure>
 </div></td></tr>
 <tr><th>IV ТИП — корені з руйнуванням біфуркації</th><td><div class="gal">
-  <figure><img class="aimg" src="images/laz4-008.jpg" width="216" height="139" loading="lazy" alt="Корені IV типу"></figure>
+  <figure><img class="aimg mala" src="images/laz4-008.jpg" width="216" height="139" loading="lazy" alt="Корені IV типу"></figure>
 </div></td></tr>
 </tbody>
 </table>
@@ -296,16 +300,16 @@ fbq('track', 'PageView');
 <caption>Схема 1. Штифтові конструкції</caption>
 <tbody>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-009.jpg" width="99" height="227" loading="lazy" alt="Індивідуальні металеві вкладки"></figure>
+  <figure><img class="aimg mala" src="images/laz4-009.jpg" width="99" height="227" loading="lazy" alt="Індивідуальні металеві вкладки"></figure>
 </div><br>ЖОРСТКІ · АКТИВНІ<br>Індивідуальні металеві вкладки</th><td>Не мають мікроретенційного зв'язку з дентином, мають ефект розколювання; при невідповідності конгруентності вкладки до стінки кореня можуть викликати неповні фрактури стінки каналу; вимагають наявності над'ясенної частини не менше 2 мм; рекомендуються при протезуванні жорсткими непрозорими каркасними коронками.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-010.jpg" width="103" height="231" loading="lazy" alt="Стандартні анкерні штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-010.jpg" width="103" height="231" loading="lazy" alt="Стандартні анкерні штифти"></figure>
 </div><br>ЖОРСТКІ · АКТИВНІ<br>Стандартні анкерні штифти</th><td>Фізико-механічні параметри відрізняються від властивостей дентину кореня; незадовільні естетичні можливості реставрації; не мають адгезії з дентином кореня — вимагають точного розрахунку глибини занурення, діаметру і форми для ретенції; концентрують напругу в апікальній третині і на кожному перетині та без поглинання передають на періодонт.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-011.jpg" width="105" height="244" loading="lazy" alt="Стандартні пасивні металеві штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-011.jpg" width="105" height="244" loading="lazy" alt="Стандартні пасивні металеві штифти"></figure>
 </div><br>ЖОРСТКІ · ПАСИВНІ<br>Стандартні пасивні металеві штифти</th><td>Фізико-механічні параметри відрізняються від властивостей дентину кореня; незадовільні естетичні можливості реставрації; можна застосовувати лише в каналах стандартного перерізу; великий обсяг цементу для фіксування може призводити до розцементування; м'якший розподіл напруги на стінки кореневого каналу, що збільшується до апікальної третини.</td></tr>
 <tr><th><div class="gal">
-  <figure><img class="aimg" src="images/laz4-012.jpg" width="96" height="230" loading="lazy" alt="Стандартні скловолоконні штифти"></figure>
+  <figure><img class="aimg mala" src="images/laz4-012.jpg" width="96" height="230" loading="lazy" alt="Стандартні скловолоконні штифти"></figure>
 </div><br>ЕЛАСТИЧНІ · ПАСИВНІ<br>Стандартні скловолоконні штифти та індивідуальні армовані композитні вкладки</th><td>Відсутність корозії; фізико-механічні параметри близькі до параметрів тканин зуба; фіксуються в адгезивній техніці з одержанням мікромеханічного зв'язку; рівномірно розподіляють жувальний тиск на періодонт.</td></tr>
 </tbody>
 </table>
@@ -317,7 +321,7 @@ fbq('track', 'PageView');
 
 <h2>Етапи реставрації на скловолоконному штифті</h2>
 <h3>Клінічний приклад 1</h3>
-<p>Пропонуємо вашій увазі клінічний приклад відновлення сильно зруйнованого бічного різця на скловолоконному штифті системи ІзіПост/EasyPost компанії Дентсплай/Dentsply у тривалому періоді спостереження. Система включає комплект скловолоконних штифтів ІзіПост з відповідними за конусністю і розмірами дрилями для підготовки ложа під штифт (діаметр 0,8 — жовте і червоне маркування і діаметр 1,0 — синє і зелене маркування), Ларго і шаблон для підбору розміру штифта. Ці штифти складаються з 60% скловолокна і 40% епоксидної смоли, хімічно інертні, не токсичні, рентгеноконтрастні, їх можна стерилізувати автоклавуванням. Межа міцності на згинання становить 560 МПа. Щоб зламати скловоло­конний штифт діаметром 1 мм, потрібно докласти зусилля 160 кг.<sup>17-20</sup></p>
+<p>Пропонуємо вашій увазі клінічний приклад відновлення сильно зруйнованого бічного різця на скловолоконному штифті системи ІзіПост/EasyPost компанії Дентсплай/Dentsply у тривалому періоді спостереження. Система включає комплект скловолоконних штифтів ІзіПост з відповідними за конусністю і розмірами дрилями для підготовки ложа під штифт (діаметр 0,8 — жовте і червоне маркування і діаметр 1,0 — синє і зелене маркування), Ларго і шаблон для підбору розміру штифта. Ці штифти складаються з 60% скловолокна і 40% епоксидної смоли, хімічно інертні, не токсичні, рентгеноконтрастні, їх можна стерилізувати автоклавуванням. Межа міцності на згинання становить 560 МПа. Щоб зламати скловолоконний штифт діаметром 1 мм, потрібно докласти зусилля 160 кг.<sup>17-20</sup></p>
 
 <p>Усі етапи цього відновлення виконано понад 5 років тому за класичним протоколом. Зуб лікований резорцин-формаліновим методом, причому кореневий канал вільно прохідний на всю довжину, а дентин має яскраво-червоний відтінок.</p>
 
@@ -536,7 +540,7 @@ fbq('track', 'PageView');
 <li>Leena Verma, Sidhi Passi. Glass Fibre-Reinforced Composite Post and Core Used in Decayed Primary Anterior Teeth: A Case Report//Case Rep Dent. — 2011.</li>
 <li>Терри Д.//Институт стоматологии. — 2003. — 4:79-81.</li>
 <li>Марко Феррари. Современная реставрация зубов после эндодонтического лечения//www.arkom-org.com</li>
-<li>Пьер-Люк Рейно. Cветопроводимость стекловолоконных штифтов//сайт www.arkom-org.com</li>
+<li>Пьер-Люк Рейно. Светопроводимость стекловолоконных штифтов//сайт www.arkom-org.com</li>
 <li>Рутковская А.С. Применение штифтов в терапевтической стоматологии//Современная стоматология. — 2006. — 4:14-17.</li>
 <li>Герсамия З. Реставрация зуба на корне в адгезивной технике направленной усадки. Выбор метода лечения при восстановлении сильноразрушенных зубов//ДентАрт. — 2014. — 4:11-18.</li>
 <li>Ross RS, Nicholls JI, Harrington GW. A comparison of strains generated during placement of five endodontic posts.//J Endodont. — 1991. — 17:450-6.</li>
@@ -587,8 +591,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

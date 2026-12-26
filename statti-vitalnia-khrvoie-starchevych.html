@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/star-001.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Хрвоє Старчевич: «Найважливіше у стоматології – зробити так, щоб пацієнти були щасливими»","author":{"@type":"Person","name":"Hanna Antypovych"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-vitalnia-khrvoie-starchevych"}
+{"@context":"https://schema.org","@type":"Article","headline":"Хрвоє Старчевич: «Найважливіше у стоматології – зробити так, щоб пацієнти були щасливими»","author":{"@type":"Person","name":"Hanna Antypovych"},"image":"https://radlinsky.com.ua/images/star-001.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-vitalnia-khrvoie-starchevych"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -194,7 +198,7 @@ fbq('track', 'PageView');
 <p class="intro">Сьогодні у Вітальні «ДентАрта» – доктор Хрвоє Старчевич, засновник і президент Хорватської академії естетичної стоматологічної медицини, організатор конгресів стоматологів у Корчулі й Задарі, член ITI – Інтернаціональної команди імплантологів, World implant leading center – Міжнародного центру сучасної імплантології, редактор журналу Stomatologiczny-Poland. Колеги з багатьох країн знають доктора Старчевича як талановитого лектора і автора цікавих статей у багатьох стоматологічних виданнях. Він представник молодого покоління стоматологів, яке прагне впровадження у стоматологічну практику найсучасніших методів і матеріалів…</p>
 <p class="q">– Шановний пане Старчевичу, раді вітати Вас у Вітальні міжнародного журналу «ДентАрт»! Хорватія, Lijepa Vasa Domovina, як і Україна, відновила свою державну незалежність у 1991 році. Ми бачимо, що за роки незалежності українська стоматологія стала самодостатньою, розвивається дуже динамічно, з'явилися оригінальні школи, методики, нові технології. А які тенденції розвитку стоматології у вашій країні?</p>
 <p class="a">– По-перше, я дуже гордий тим, що можу дати інтерв'ю для такого професійного стоматологічного журналу в Україні, як «ДентАрт».</p>
-<p>Хорватія і Україна мають багато спільних моментів: схожі мови, хоча писемність і різна, доброзичливі люди, здобута 1991 року незалежність; хорвати й українці входили до племінного союзу антів у ІV-VII століттях, а потім разом з частиною українського народу ми були у складі Австро-Угорської імперії і мріяли про відновлення незалежності наших держав, боролися за неї все ХХ століття...</p>
+<p>Хорватія і Україна мають багато спільних моментів: схожі мови, хоча писемність і різна, доброзичливі люди, здобута 1991 року незалежність; хорвати й українці входили до племінного союзу антів у IV-VII століттях, а потім разом з частиною українського народу ми були у складі Австро-Угорської імперії і мріяли про відновлення незалежності наших держав, боролися за неї все ХХ століття...</p>
 <p>Якщо говорити про сучасну стоматологію, то в наших країнах відбуваються аналогічні процеси: швидке впровадження нових технологій і матеріалів, удосконалення стоматологічної освіти. Коли я навчався, у Хорватії було два стоматологічних університети, один у Загребі, студентом якого я був, а другий у Рієці (місто за 150 км від Загреба до моря). Відмінності між ними полягали в тому, що у Загребі була Школа стоматології, а в Рієці відділення стоматології було і досі є частиною медичного факультету університету. Нині в Хорватії у нас також є Школа стоматології у Спліті, Осієку і частина в Загребі, де викладають англійською мовою. Якщо ви хочете вчитися в Осієку та англійському відділенні в Загребі, повинні платити 10000 євро на рік. Але все ще найцінніший диплом – Загребського університету.</p>
 <div class="gal">
   <figure><img class="aimg" src="images/star-002.jpg" width="499" height="378" loading="lazy" alt="Виступ з лекцією в Індонезії, 2009 рік."></figure>
@@ -320,8 +324,8 @@ Pravi sinko roda svoga neka bude zdrav!<br><br>
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

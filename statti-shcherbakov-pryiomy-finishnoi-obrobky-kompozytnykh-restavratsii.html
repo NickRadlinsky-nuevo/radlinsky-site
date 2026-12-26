@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/sherb80-019.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Прийоми фінішної обробки композитних реставрацій","author":{"@type":"Person","name":"Віктор Щербаков"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-shcherbakov-pryiomy-finishnoi-obrobky-kompozytnykh-restavratsii"}
+{"@context":"https://schema.org","@type":"Article","headline":"Прийоми фінішної обробки композитних реставрацій","author":{"@type":"Person","name":"Віктор Щербаков"},"image":"https://radlinsky.com.ua/images/sherb80-019.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-shcherbakov-pryiomy-finishnoi-obrobky-kompozytnykh-restavratsii"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -242,7 +246,7 @@ fbq('track', 'PageView');
 
 <h3>Шліфування</h3>
 <figure style="max-width:600px;margin:24px auto 0"><img class="aimg" src="images/sherb80-010.jpg" width="450" height="296" loading="lazy" alt="Обробка поверхні композиту силіконовими головками Енхенс" style="width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff"></figure>
-<p class="cap">Обробка поверхні композиту силіконовими головками Енхенс/Enhance компанії Дентсплай/Dentsply (наявні аналоги: Ван Глосc/One Gloss компанії Шофу/Shofu, Айдентофлекс Композит Полішерс/Identoflex Composite Polishers (жовті форми) компанії Керр/Kerr). Інтенсивність абразії цих інструментів можна змінювати, дозуючи тиск на наконечник під час роботи. Фініри середньої абразивності чинять дуже помірний вплив: їх шліфувальної активності достатньо, щоб знімати шари композиту, але вони абсолютно нешкідливі для емалі. Саме за допомогою цих фінішних інструментів досягається вирівнювання рівня матеріалу щодо тканин зуба. Робота головками Енхенс/Enhance повинна вестися без водяного охолодження, інакше візуальний контроль стає неможливим. Відповідно слід бути обережними і працювати на низьких обертах, щоб не допустити перегрівання зуба. Після використання головок поверхня композиту повинна мати легкий блиск і рівномірну поперечну смугастість.</p>
+<p class="cap">Обробка поверхні композиту силіконовими головками Енхенс/Enhance компанії Дентсплай/Dentsply (наявні аналоги: Ван Глосс/One Gloss компанії Шофу/Shofu, Айдентофлекс Композит Полішерс/Identoflex Composite Polishers (жовті форми) компанії Керр/Kerr). Інтенсивність абразії цих інструментів можна змінювати, дозуючи тиск на наконечник під час роботи. Фініри середньої абразивності чинять дуже помірний вплив: їх шліфувальної активності достатньо, щоб знімати шари композиту, але вони абсолютно нешкідливі для емалі. Саме за допомогою цих фінішних інструментів досягається вирівнювання рівня матеріалу щодо тканин зуба. Робота головками Енхенс/Enhance повинна вестися без водяного охолодження, інакше візуальний контроль стає неможливим. Відповідно слід бути обережними і працювати на низьких обертах, щоб не допустити перегрівання зуба. Після використання головок поверхня композиту повинна мати легкий блиск і рівномірну поперечну смугастість.</p>
 
 <h3>Полірування</h3>
 <figure style="max-width:600px;margin:24px auto 0"><img class="aimg" src="images/sherb80-011.jpg" width="449" height="296" loading="lazy" alt="Обробка поверхні композиту полірами ПоГоу" style="width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff"></figure>
@@ -252,7 +256,7 @@ fbq('track', 'PageView');
 <p class="cap">Услід за ПоГоу/PoGo у цьому протоколі фінішної обробки пропонується використання зуботехнічної повстяної нитяної щітки для прямого наконечника. Ці щітки виконують роль проміжної ланки перед остаточним поліруванням за допомогою паст.</p>
 
 <figure style="max-width:600px;margin:24px auto 0"><img class="aimg" src="images/sherb80-013.jpg" width="450" height="285" loading="lazy" alt="Полірування пастою ПризмаГлосс Екстра Файн" style="width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff"></figure>
-<p class="cap">Полірування композиту за допомогою пасти ПризмаГлосс Екстра Файн/PrismaGloss Еxtra Fine компанії Дентсплай (аналог: Шайни С/Shiny C компанії Мічеріум/Micerium). Пасти надають поверхні композиту іскристого сухого блиску.</p>
+<p class="cap">Полірування композиту за допомогою пасти ПризмаГлосс Екстра Файн/PrismaGloss Extra Fine компанії Дентсплай (аналог: Шайни С/Shiny C компанії Мічеріум/Micerium). Пасти надають поверхні композиту іскристого сухого блиску.</p>
 
 <figure style="max-width:600px;margin:24px auto 0"><img class="aimg" src="images/sherb80-014.jpg" width="285" height="450" loading="lazy" alt="Вигляд через кілька днів після фінішної обробки" style="width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#fff"></figure>
 <p class="cap">Вигляд через кілька днів після фінішної обробки. Після правильного і ретельного виконання протоколу фінішної обробки будь-які межі (як оптичні, так і топографічні) перестали бути помітні.</p>
@@ -323,8 +327,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

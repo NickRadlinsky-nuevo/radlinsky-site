@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/gris70-019.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Фактори багатоколірності зубів і реставрацій","author":[{"@type":"Person","name":"Володимир Грісімов"},{"@type":"Person","name":"Жанна Хіора"}],"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-hrisimov-khiora-faktory-bahatokolirnosti-zubiv-i-restavratsii"}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Фактори багатоколірності зубів і реставрацій","author":[{"@type":"Person","name":"Володимир Грісімов"},{"@type":"Person","name":"Жанна Хіора"}],"image":"https://radlinsky.com.ua/images/gris70-019.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-hrisimov-khiora-faktory-bahatokolirnosti-zubiv-i-restavratsii"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -254,7 +258,7 @@ fbq('track', 'PageView');
 </div>
 <p>Обчислення за цією формулою, виходячи з даних таблиці 1, свідчить, що мінімальне значення кольоронасиченості — у зразка завтовшки 0,08 мм, а максимальне — у зразка завтовшки 1,18 мм. Цікаво зазначити, що значення кольоронасиченості у зразка нескінченної товщини дещо менше, ніж у зразка завтовшки 0,18 мм, тоді як при візуальному порівнянні цього не видно. Імовірно, тому в кольорометрії (у колірному просторі CIE L*u*v* — аналозі CIE L*a*b*) існує поняття психометричної кольоронасиченості (Psyhometric saturation — s<sub>uv</sub>), яка дорівнює:<sup>4</sup></p>
 <div class="gal">
-  <figure><img class="aimg" src="images/gris70-022.jpg" width="188" height="120" loading="lazy" alt="Формула (3): s(uv) = C* / L*"></figure>
+  <figure><img class="aimg mala" src="images/gris70-022.jpg" width="188" height="120" loading="lazy" alt="Формула (3): s(uv) = C* / L*"></figure>
 </div>
 <p>Обчислення за формулою (3) свідчить, що кольоронасиченість зразка нескінченної товщини більша, ніж зразка завтовшки 0,18 мм.</p>
 <p>При розміщенні зразка на чорній підкладці кольоронасиченість значною мірою зменшується.<sup>2</sup> Кольоронасиченість зменшується і за відсутності підкладки, але менше, ніж при контакті з чорною підкладкою. Цей факт зумовлений тим, що у будь-якому оптично неоднорідному середовищі, яке слабко поглинає світло, короткохвильове світло розсіюється більше, ніж довгохвильове, оскільки коефіцієнт розсіяння обернено пропорційний довжині хвилі. Ступінь такої залежності різний у матеріалів з різною прозорістю. У емалевих і дентинових відтінків коефіцієнт розсіяння обернено пропорційний першому ступеню довжини хвилі.<sup>5</sup> У відтінків типу «incisal» (прозорих) коефіцієнт розсіяння обернено пропорційний не менше, ніж другому ступеню довжини хвилі. Це зумовлено тим, що характер розсіяння світла в дентинових і емалевих відтінках близький до багатократного, а в прозорих відтінках — до релєєвського.<sup>6</sup> Тому при проходженні світлового потоку через зразок матеріалу завтовшки менше X<sub>∞</sub> переважно відбувається розсіяння, а отже і об'ємне відбиття короткохвильового світла. При цьому довгохвильове світло (помаранчеве, червоне) розсіюється менше, проходить через зразок і, долаючи межу «зразок — повітря», виходить із зразка. Невелика частина світла, що досягло цієї межі (близько 5%), відбивається від неї і повертається в зразок (френелівське відбиття). Таким чином, має місце втрата якоїсь частини довгохвильового світла, відбитого об'ємом матеріалу. Величина цієї частини зростає при зменшенні коефіцієнта розсіяння і товщини зразка.</p>
@@ -269,7 +273,7 @@ fbq('track', 'PageView');
 <p>Найбільші втрати довгохвильового світла при відбитті об'ємом матеріалу видно на мал. 10, де подано спектри відбиття від прозорого відтінку YT. В оптичному контакті з білою підкладкою за будь-якої поданої товщини зразки демонструють жовтий колір (три верхні спектральні криві). Ті ж самі зразки без підкладки показують сіро-синій (товщина 2,10 мм і 3,15 мм) і сіро-фіолетовий колір (товщина 1,05 мм). При цьому спектри відбиття від зразків 2,10 мм і 3,15 мм майже співпадають. У колірному просторі CIE L*a*b* інверсія кольору від жовтого до сіро-синього означає зменшення показника L* і перехід від позитивних до негативних значень показника b* (таблиця 2). Інверсія кольору від жовтого до сіро-фіолетового означає ще і зменшення негативних значень показника a*, оскільки в колірному просторі CIE L*a*b* (круг Манселла) червоний колір розташований ближче до фіолетового, ніж до жовтого. Така інверсія кольору зумовлена тим, що характер розсіяння світла у прозорих відтінках близький до релєєвського і при цьому у композитів середні значення коефіцієнтів поглинання (K) менші, ніж середні коефіцієнти розсіяння (S), приблизно на порядок.<sup>5</sup></p>
 <div class="tbl-wrap">
 <table class="dtable">
-<caption>Таблицz 2. Показники CIE L*a*b* зразків композиту Філтек YT</caption>
+<caption>Таблиця 2. Показники CIE L*a*b* зразків композиту Філтек YT</caption>
 <thead><tr><th>Товщина зразків, мм</th><th>L*</th><th>a*</th><th>b*</th></tr></thead>
 <tbody>
 <tr><td colspan="4"><strong>На білій підкладці</strong></td></tr>
@@ -366,8 +370,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

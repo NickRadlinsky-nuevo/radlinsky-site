@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/knupf77-018.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Біоестетична реконструкція. Етапність і методи","author":{"@type":"Person","name":"Вольфганг Х. Кнупфер"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-knupfer-bioestetychna-rekonstruktsiia-etapnist-i-metody"}
+{"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"Біоестетична реконструкція. Етапність і методи","author":{"@type":"Person","name":"Вольфганг Х. Кнупфер"},"image":"https://radlinsky.com.ua/images/knupf77-018.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-knupfer-bioestetychna-rekonstruktsiia-etapnist-i-metody"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -197,7 +201,7 @@ fbq('track', 'PageView');
         <div class="row"><div class="lbl">Резюме</div><div>У статті подано докладний опис біоестетичної комплексної реконструкції, яка включає об'єктивне обстеження з урахуванням даних біоестетичного, функціонального, структурного, біологічного аналізу, аналізу естетики обличчя, форми зубів, після чого розробляється план лікування з вибором матеріалів і методів, а також оцінкою можливих складнощів і прогнозу.</div></div>
         <div class="row"><div class="lbl">Ключові слова</div><div>біоестетична реконструкція, біоестетичний аналіз, аналіз естетики обличчя і форми зубів, функціональний, структурний і біологічний аналіз.</div></div>
         <div class="row"><div class="lbl">Abstract</div><div class="en">In the article is presented a detailed description of complex bioesthetic reconstruction, which includes a physical examination, taking into account the data of bioesthetic, functional, structural and biological analyses, face esthetic analysis, teeth shape analysis. After that the specialist elaborates the treatment plan, making a choice of materials and methods and evaluates the possible complications and prognosis.</div></div>
-        <div class="row"><div class="lbl">Key words</div><div class="en">bioesthetic reconstruction, bioesthetic evaluation, face esthetic аnd teeth shape analysis, function, structure and biological analysis.</div></div>
+        <div class="row"><div class="lbl">Key words</div><div class="en">bioesthetic reconstruction, bioesthetic evaluation, face esthetic and teeth shape analysis, function, structure and biological analysis.</div></div>
       </div>
       <div class="art-body">
 <p class="lead">У повсякденній стоматологічній практиці вибір правильного рішення залежить від усіх запланованих методів обстеження і аналізу.</p>
@@ -362,7 +366,7 @@ fbq('track', 'PageView');
       <div class="mr-grid">
         <a class="mr-card" href="statti-knupfer-bioestetychna-otsinka-i-rekonstruktsiia.html"><img src="images/knu-035.jpg" alt="" loading="lazy" decoding="async"><span class="mr-name">Біоестетична оцінка і реконструкція: інструменти, правила, етапи і методи</span><span class="mr-meta">Вольфганг Х. Кнупфер</span></a>
         <a class="mr-card" href="statti-ponomarenko-rekonstruktsiia-linii-usmishky.html"><img src="images/pon3-042.jpg" alt="" loading="lazy" decoding="async"><span class="mr-name">Реконструкція лінії усмішки — консервативна корекція естетики</span><span class="mr-meta">Ольга Пономаренко</span></a>
-        <a class="mr-card" href="statti-ponomarenko-rekonstruktsiia-linii-usmishky-konservatyvna-korektsiia.html"><img src="images/pono163-042.jpg" alt="" loading="lazy" decoding="async"><span class="mr-name">Реконструкція лінії усмішки — консервативна корекція естетики</span><span class="mr-meta">Olga Ponomarenko · «ДентАрт» 2016</span></a>
+        <a class="mr-card" href="statti-ponomarenko-restavratsiya-zubiv-i-zubnykh-riadiv.html"><img src="images/pon-06.jpg" alt="" loading="lazy" decoding="async"><span class="mr-name">Особливості реставрації зубів і зубних рядів</span><span class="mr-meta">Ольга Пономаренко</span></a>
       </div>
     </div>
   </section>
@@ -398,8 +402,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/rud24-002.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Формування всієї довжини кореневого каналу. Значення, обґрунтування та користь","author":[{"@type":"Person","name":"Кліффорд Раддл"},{"@type":"Person","name":"Пьєр Машту"},{"@type":"Person","name":"Джон Вест"}],"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-ruddle-formuvannia-vsiei-dovzhyny-korenevoho-kanalu"}
+{"@context":"https://schema.org","@type":"Article","headline":"Формування всієї довжини кореневого каналу. Значення, обґрунтування та користь","author":[{"@type":"Person","name":"Кліффорд Раддл"},{"@type":"Person","name":"Пьєр Машту"},{"@type":"Person","name":"Джон Вест"}],"image":"https://radlinsky.com.ua/images/rud24-002.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-ruddle-formuvannia-vsiei-dovzhyny-korenevoho-kanalu"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -206,7 +210,7 @@ fbq('track', 'PageView');
 </div>
 <p class="lead">Метою ендодонтичного лікування є запобігання ураженню ендодонтичного походження, яке називають апікальним періодонтитом, або його лікування. Участь бактерій у патогенезі ендодонтичних захворювань добре встановлена, і тому дуже важливо знищити ці патогени, використовуючи найвищий рівень розроблених на даний момент стандартів. Ця мета клінічно досягається шляхом формування, очищення та пломбування систем кореневих каналів. Ці три стовпи часто називають ендодонтичною тріадою або сучасним терміном – ендодонтична трифекта.</p>
 <h2>Роль формування кореневого каналу на всю довжину в ендодонтичному препаруванні</h2>
-<p>Grossman<sup>1</sup> описав механічне очищення як найважливішу частину лікування кореневих каналів. Пізніше Bystrоm і Sundqvist<sup>2</sup> змогли продемонструвати ефективність тільки механічних інструментів, без антисептичних іригаційних засобів і внутрішньоканальних пов'язок, для зменшення бактеріального навантаження на інфіковані системи кореневих каналів. Пізніше, у 1985 році, ті ж автори продемонстрували, що найкращих результатів можна досягти за допомогою комбінації механічна обробка/антисептична іригація NaOCl, тому часто вживається термін «хіміко-механічна підготовка».<sup>3</sup></p>
+<p>Grossman<sup>1</sup> описав механічне очищення як найважливішу частину лікування кореневих каналів. Пізніше Bystrom і Sundqvist<sup>2</sup> змогли продемонструвати ефективність тільки механічних інструментів, без антисептичних іригаційних засобів і внутрішньоканальних пов'язок, для зменшення бактеріального навантаження на інфіковані системи кореневих каналів. Пізніше, у 1985 році, ті ж автори продемонстрували, що найкращих результатів можна досягти за допомогою комбінації механічна обробка/антисептична іригація NaOCl, тому часто вживається термін «хіміко-механічна підготовка».<sup>3</sup></p>
 <p>Біологічно обґрунтовано, що достатня механічна інструментальна обробка системи кореневих каналів є важливою для очищення всіх органічних матеріалів, включаючи предентин, і забезпечує можливість проникнення та обміну іригаційних розчинів у системі кореневих каналів. Єдиний спосіб створити достатній простір у верхівковій третині, не пошкоджуючи цю важливу й делікатну анатомічну ділянку, полягає в реалізації точного препарування та формування кореневого каналу на всю довжину, підтримуючи апікальну протяжність кореневого каналу настільки малою, наскільки це можливо, з достатньою конусністю за фізіологічним звуженням, щоб забезпечити глибоке розміщення іригаційної голки та перемішування іригаційного розчину.</p>
 <p>Вражає той факт, що ще у 2001 році система формування ProTaper (Dentsply Sirona) надала стоматологам фінішні файли з прогресивною конусністю на 7 %, 8 % та 9 % у їхніх апікальних 3 мм препарування кореневого каналу для створення форми на всій довжині кореневого каналу, за чим слідують регресивні звуження до D16. Збільшений апікальний конус також забезпечує доступ до апікальної анатомії шляхом скорочення довжини бічних каналів, таким чином покращуючи доступ до їх очищення. Нещодавно випущена ендодонтична система ProTaper Ultimate (Dentsply Sirona) зберігає спадщину цієї унікальної та знакової функції з додаванням більш консервативного препарування коронки, щоб безкомпромісно відповідати сучасній концепції мінімально інвазивної ендодонтії (МІЕ) (рис. 1).</p>
 <div class="gal g1">
@@ -250,7 +254,7 @@ fbq('track', 'PageView');
 <li>Card S. J., Sigurdsson A., rstavik D., et al. The effectiveness of increased apical enlargement in reducing intracanal bacteria. J Endod. 2002;28(11):779–83. doi:10.1097/00004770-200211000-00008</li>
 <li>Rollison S., Barnett F., Stevens R. H. Efficacy of bacterial removal from instrumented root canals in vitro related to instrumentation technique and size. Oral Surg Oral Med Oral Pathol Oral Radiol Endod. 2002;94(3):366–71. doi:10.1067/moe.2002.126164</li>
 <li>Fornari V. J., Silva-Sousa Y. T., Vanni J. R., et al. Histological evaluation of the effectiveness of increased apical enlargement for cleaning the apical third of curved canals. Int Endod J. 2010;43(11):988–94. doi:10.1111/j.1365-2591.2010.01724.x</li>
-<li>Souza R. A., Dantas J. C., Brandгo P. M., et al. Apical third enlargement of the root canal and its relationship with the repair of periapical lesions. Eur J Dent. 2012;6(4):385–8.</li>
+<li>Souza R. A., Dantas J. C., Brandão P. M., et al. Apical third enlargement of the root canal and its relationship with the repair of periapical lesions. Eur J Dent. 2012;6(4):385–8.</li>
 <li>Yared G. M., Bou Dagher F. E. Apical enlargement: influence on the sealing ability of the vertical compaction technique. J Endod. 1994;20(7):313–4. doi:10.1016/S0099-2399(06)80091-9</li>
 <li>Saini H. R., Sangwan P., Sangwan A. Pain following foraminal enlargement in mandibular molars with necrosis and apical periodontitis: A randomized controlled trial. Int Endod J. 2016;49(12):1116–23. doi:10.1111/iej.12583</li>
 <li>De Freitas Portela F. S. M., De Martin A. S., Pelegrine R. A., et al. Effect of Foraminal Enlargement on Postoperative Pain in Necrotic Single-Rooted Teeth: A Randomized Clinical Trial. J Endod. 2021;47(7):1046–51. doi:10.1016/j.joen.2021.04.008</li>
@@ -323,8 +327,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>

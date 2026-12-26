@@ -38,14 +38,14 @@ fbq('track', 'PageView');
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://radlinsky.com.ua/images/ponbl-002.jpg">
   <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Реставрація зубів зі спецефектом Natural-Bleach","author":{"@type":"Person","name":"Ольга Пономаренко"},"publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-ponomarenko-natural-bleach"}
+{"@context":"https://schema.org","@type":"Article","headline":"Реставрація зубів зі спецефектом Natural-Bleach","author":{"@type":"Person","name":"Ольга Пономаренко"},"image":"https://radlinsky.com.ua/images/ponbl-002.jpg","publisher":{"@type":"Organization","name":"Навчальний центр «Аполлонія»","logo":{"@type":"ImageObject","url":"https://radlinsky.com.ua/images/logo-full.png"}},"isPartOf":{"@type":"Periodical","name":"ДентАрт","issn":"1993-2170"},"inLanguage":"uk","url":"https://radlinsky.com.ua/statti-ponomarenko-natural-bleach"}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap"></noscript>
   <style>
-    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#8C867C;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
+    :root{--enamel:#F7F4EC;--porcelain:#FCFBF6;--ink:#1B1916;--ink-soft:#56514A;--ink-faint:#706A61;--petrol:#133B38;--petrol-deep:#0D2A28;--brass:#B0894F;--brass-bright:#C79A57;--line:rgba(27,25,22,.13);--line-light:rgba(247,244,236,.18);--display:'Spectral',Georgia,serif;--sans:'Manrope',system-ui,sans-serif;--maxw:1180px;--ease:cubic-bezier(.22,.61,.36,1)}
     *{box-sizing:border-box;margin:0;padding:0}
     html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
     body{font-family:var(--sans);background:var(--enamel);color:var(--ink);line-height:1.6;font-size:17px;letter-spacing:.005em;overflow-x:hidden}
@@ -135,6 +135,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   
     /* ── Читайте також + CTA ── */
     .more-read{padding:56px 0 8px;border-top:1px solid var(--line)}
@@ -157,6 +158,9 @@ fbq('track', 'PageView');
     .btn-ghost:hover{border-color:var(--brass-bright);color:var(--brass-bright)}
     @media(max-width:860px){.mr-grid{grid-template-columns:1fr;gap:18px}.mr-card img{height:200px}}
 
+    /* на телефоні одиночні та широкі фото — на всю ширину */
+    @media(max-width:560px){.gal figure:only-child,.gal>img:only-child,.gal.g1 figure{grid-column:1 / -1}.gal img.mala{max-width:240px}}
+    @media(max-width:560px){.gal figure:has(>img.wide){grid-column:1 / -1}}
   </style>
 </head>
 <body>
@@ -226,7 +230,7 @@ fbq('track', 'PageView');
 <h3>Оперативна підготовка, препарування</h3>
 <p>Будь-яке втручання вимагає чітких протоколів ведення пацієнта, глибина інвазії і вид клінічного виконання безпосередньо залежать від початкової клінічної ситуації.</p>
 <p>Якщо колір зубів не вимагає естетичної корекції, у випадках з раніше відбіленими зубами втручання провадиться лише з метою реконструкції форми, і тоді немає потреби повністю перекривати вестибулярну поверхню зуба, препарування робиться з орієнтацією на дефект. Реставрація може виконуватися на непрепарованих зубах (тоді емаль має бути хоча б поверхово зашліфована), і слід розуміти, що кінцевий результат реставрації буде зі збільшенням об'єму. Така тактика виправдана за необхідності збільшення розмірів коронок зубів (наявність трем, діастеми), коли є дефіцит емалевого об'єму.</p>
-<p>Щадне ставлення до природних тканин, можливість уникнути радикального препарування, малоінвазивні конструкції – це основні завдання, спрямовані на зниження біологічної вартості реставрації. Емаль має велике значення для адгезії, тому, препаруючи її під композитний вініp, оператор повинен максимально зберегти підлеглу оригінальну структуру емалевого об'єму, обов'язково видаляється лише безпризмовий 30 мкм шар для посилення адгезивного з'єднання. Існують різні думки щодо обробки ріжучого краю, але одне правило залишається незмінним: межа композит – зуб не повинна перебувати в оклюзійному контакті із зубами-антагоністами. Для запобігання цьому досить виявити точки оклюзійного контакту за допомогою артикуляційного паперу і враховувати їх позицію під час планування препарування.</p>
+<p>Щадне ставлення до природних тканин, можливість уникнути радикального препарування, малоінвазивні конструкції – це основні завдання, спрямовані на зниження біологічної вартості реставрації. Емаль має велике значення для адгезії, тому, препаруючи її під композитний вінір, оператор повинен максимально зберегти підлеглу оригінальну структуру емалевого об'єму, обов'язково видаляється лише безпризмовий 30 мкм шар для посилення адгезивного з'єднання. Існують різні думки щодо обробки ріжучого краю, але одне правило залишається незмінним: межа композит – зуб не повинна перебувати в оклюзійному контакті із зубами-антагоністами. Для запобігання цьому досить виявити точки оклюзійного контакту за допомогою артикуляційного паперу і враховувати їх позицію під час планування препарування.</p>
 <p>За наявності незначних дефектів, наприклад при крейдоподібно-крапчастій формі флюорозу, або коли є запит на корекцію кольору зубів натуральних відтінків А1, А2, В1, В2 у бік ультрасвітлих відтінків відбілених зубів, тверді тканини препаруються на мінімальну глибину (0,3–0,5 мм), а межу препарування розміщують над яснами. Оптичні властивості композитних матеріалів дозволяють над'ясенній межі препарування залишатися невидимою, тому пришийковий уступ зводять до мінімуму і його не занурюють у зону ясенного жолобка.</p>
 <p>Потрібен контроль товщини та оптичної щільності матеріалу для рівномірного перекриття колишнього відтінку зуба.</p>
 <p>У ситуаціях з помітними дефектами емалі та дентину при дисколоритах дуже складно повністю замаскувати значну зміну кольору зуба без застосування на внутрішніх шарах реставрації відтінків композиту високої яскравості та опаковості в зоні дентину. У таких випадках допускається радикальніше препарування – для виконання техніки «білого аркуша». Глибина препарування вестибулярної поверхні може досягати 0,9 мм у залежності від ступеня пігментації. Для видалення твердих тканин і досягнення потрібної глибини препарування застосовують коносоподібний алмазний бор із заокругленим кінчиком. Пришийкова межа препарування у вигляді жолоба може мати глибину 0,4–0,5 мм, цього достатньо для маскування внутрішніх тканин зі зміненим кольором.</p>
@@ -470,8 +474,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>
