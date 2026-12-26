@@ -80,6 +80,8 @@ titles, descs = collections.defaultdict(list), collections.defaultdict(list)
 for f, p in pages.items():
     t = raw[f]; head = t[:t.find("</head>")]; css = " ".join(re.findall(r"<style>(.*?)</style>", t, re.S))
     if not t.rstrip().endswith("</html>"): add("файл обірвано", f)
+    for h, _ in p.links:
+        if h.startswith("tel:") and h != "tel:+380661918300": add("телефон у низу сторінки не наш", f, h)
     twice = [k for k, c in collections.Counter(p.ids).items() if c > 1]
     if twice: add("однакові id", f, str(twice))
     m = re.search(r"<title>(.*?)</title>", head, re.S); titles[m[1].strip() if m else ""].append(f)

@@ -84,7 +84,7 @@ fbq('track', 'PageView');
     .theme-head{padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:30px}
     .theme-head h2{font-family:var(--display);font-weight:400;font-size:1.5rem;color:var(--petrol)}
     .theme-head p{font-size:.9rem;color:var(--ink-faint);margin-top:8px;max-width:720px}
-    .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px;padding-bottom:30px}
+    .sgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:26px;padding-bottom:30px}
     .scard{display:flex;flex-direction:column;background:var(--porcelain);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
     .scard:hover{transform:translateY(-5px);box-shadow:0 18px 40px -22px rgba(27,25,22,.45)}
     .scard-img{aspect-ratio:3/2;overflow:hidden;background:var(--enamel)}
@@ -108,6 +108,7 @@ fbq('track', 'PageView');
     .footer-logo{height:52px;width:auto}
     footer.site .bottom{display:flex;justify-content:space-between;align-items:center;padding-top:26px;font-size:.8rem;color:rgba(247,244,236,.5);flex-wrap:wrap;gap:12px}
     @media(max-width:860px){footer.site .top{grid-template-columns:1fr 1fr}}
+    @media(max-width:400px){footer.site .top{grid-template-columns:1fr;gap:30px}}
   </style>
 </head>
 <body>
@@ -404,8 +405,8 @@ fbq('track', 'PageView');
         <div>
           <h5>Контакти</h5>
           <ul>
-            <li><a href="tel:+380442290000">+38 044 229-00-00</a></li>
-            <li><a href="mailto:info@radlinsky.com.ua">info@radlinsky.com.ua</a></li>
+            <li><a href="tel:+380661918300">+38 (066) 191-83-00</a></li>
+            <li><a href="mailto:nickolay@radlinsky.com.ua">nickolay@radlinsky.com.ua</a></li>
             <li><a href="contacts.html">Як дістатися</a></li>
           </ul>
         </div>
