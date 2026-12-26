@@ -43,9 +43,11 @@ fbq('track', 'ViewContent', {content_name: 'vebinary-2026', content_type: 'produ
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/b-site.css">
   <style>
-:root{--enamel:#090B10;--ink:#E8EDF3;--ink-soft:#A3AEBD;--ink-faint:#6F7A8A;--line:rgba(255,255,255,.09);--line-light:rgba(255,255,255,.14);
+/* запасний шрифт тієї ж ширини, що й Unbounded: поки той вантажиться, сторінка не стрибає */
+@font-face{font-family:'Unbounded-f';src:local('Arial'),local('Roboto');size-adjust:135%}
+:root{--enamel:#090B10;--ink:#E8EDF3;--ink-soft:#A3AEBD;--ink-faint:#8490A0;--line:rgba(255,255,255,.09);--line-light:rgba(255,255,255,.14);
 --brass:#F3B66A;--blue:#8CC8FF;--grad:linear-gradient(100deg,#8CC8FF 0%,#C9C2F0 45%,#F3B66A 100%);--card:rgba(255,255,255,.035);--r:22px;
---display:'Unbounded',system-ui,sans-serif;--sans:'Onest',system-ui,sans-serif}
+--display:'Unbounded','Unbounded-f',system-ui,sans-serif;--sans:'Onest',system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:#090B10;color:var(--ink);font-family:var(--sans);line-height:1.55;padding-top:96px;-webkit-font-smoothing:antialiased;
@@ -84,12 +86,12 @@ section{padding:72px 0}
 .hero-img .tag b{display:block;color:var(--ink);font-weight:600;font-size:.95rem}
 /* price */
 .price{background:linear-gradient(135deg,rgba(140,200,255,.08),rgba(243,182,106,.08));border:1px solid var(--line-light);border-radius:var(--r);padding:24px 26px;max-width:560px}
-.p-row{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+.p-row{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;min-height:clamp(2.2rem,4.5vw,3.2rem)}
 .p-new{font-family:var(--display);font-size:clamp(2.2rem,4.5vw,3.2rem);line-height:1;font-weight:500}
 .p-new small{font-size:.45em;margin-left:4px;font-weight:400}
 .p-old{font-size:1.2rem;color:var(--ink-faint);text-decoration:line-through;text-decoration-color:var(--brass);text-decoration-thickness:2px}
 .p-old:empty{display:none}
-.p-until{margin-top:8px;color:var(--brass);font-weight:600}
+.p-until{margin-top:8px;min-height:1.55em;color:var(--brass);font-weight:600}
 .timer{display:flex;gap:10px;margin:16px 0 18px}
 .timer div{flex:1;text-align:center;background:rgba(9,11,16,.55);border:1px solid var(--line);border-radius:14px;padding:10px 6px}
 .timer b{display:block;font-family:var(--display);font-size:1.5rem;font-weight:500;line-height:1}
@@ -170,9 +172,16 @@ section{padding:72px 0}
 .sticky .in{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .sticky b{font-family:var(--display);font-size:1.25rem;font-weight:500}
 .sticky small{display:block;font-size:.72rem;color:var(--ink-faint)}
+.sticky b small{display:inline;margin-left:4px;font-size:.8rem;font-weight:400;color:inherit}
+.pay-fail{max-width:1124px;margin:18px auto 22px;padding:14px 20px;border:1px solid rgba(243,182,106,.4);border-radius:16px;background:rgba(243,182,106,.1)}
+.pay-fail a{color:var(--brass);white-space:nowrap}
 .sticky .btn{padding:12px 20px}
 [data-mode-show]{display:none}
+/* з 1.01.2027 (data-mode=full): грудневі рядки зникають; таймера немає, тож відступ під рядком знижки */
+[data-mode=full] [data-mode-hide~=full]{display:none}
+[data-mode=full] .p-until{margin-bottom:18px}
 @media(max-width:1000px){.hero-g,.inside-g,.author-g,.bpr-g,.offer-g{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.facts-g{grid-template-columns:1fr 1fr}.prog-cols{grid-template-columns:1fr;gap:28px}.hero-img{max-width:460px}}
+@media(max-width:1180px){.pay-fail{margin-left:18px;margin-right:18px}}
 @media(max-width:720px){body{padding-top:84px;padding-bottom:78px}.wrap{padding:0 18px}section{padding:52px 0}.g2,.g3,.g4{grid-template-columns:1fr}.sticky{display:block}.price{padding:20px}.timer b{font-size:1.25rem}.hero{padding-top:12px}}
 
 .hero-img.trio{aspect-ratio:auto;max-width:520px;padding-top:34px;display:flex;align-items:flex-end}
@@ -206,7 +215,7 @@ section{padding:72px 0}
     <div class="price">
   <div class="p-row"><div class="p-new">2 999<small>грн</small></div></div>
   <div class="p-until">за весь комплект · до 31 грудня включно</div>
-  <div class="timer" data-timer aria-live="polite">
+  <div class="timer" data-timer role="timer" aria-label="До кінця акції">
     <div><b data-t="d">00</b><span>днів</span></div><div><b data-t="h">00</b><span>год</span></div><div><b data-t="m">00</b><span>хв</span></div><div><b data-t="s">00</b><span>сек</span></div>
   </div>
   <a class="btn btn-solid buy" href="https://secure.wayforpay.com/payment/s7f96975b3b59" target="_blank" rel="noopener noreferrer">Придбати комплект</a>
@@ -280,7 +289,7 @@ section{padding:72px 0}
   <div class="price">
   <div class="p-row"><div class="p-new">2 999<small>грн</small></div></div>
   <div class="p-until">за весь комплект · до 31 грудня включно</div>
-  <div class="timer" data-timer aria-live="polite">
+  <div class="timer" data-timer role="timer" aria-label="До кінця акції">
     <div><b data-t="d">00</b><span>днів</span></div><div><b data-t="h">00</b><span>год</span></div><div><b data-t="m">00</b><span>хв</span></div><div><b data-t="s">00</b><span>сек</span></div>
   </div>
   <a class="btn btn-solid buy" href="https://secure.wayforpay.com/payment/s7f96975b3b59" target="_blank" rel="noopener noreferrer">Придбати комплект</a>
@@ -356,6 +365,12 @@ if(c&&en&&'IntersectionObserver' in window){
     b.setAttribute('aria-expanded',o?'true':'false');body.style.maxHeight=o?body.scrollHeight+'px':'0px'})});
   document.querySelectorAll('.acc.open .acc-b').forEach(function(b){b.style.maxHeight=b.scrollHeight+'px'});
 })();
+</script>
+<script>
+(function(){if(new URLSearchParams(location.search).get('pay')!=='failed')return;
+var n=document.createElement('p');n.className='pay-fail';n.setAttribute('role','alert');
+n.innerHTML='Оплата не пройшла. Спробуйте ще раз або зателефонуйте нам: <a href="tel:+380661918300">+38 (066) 191-83-00</a>';
+document.querySelector('main').prepend(n)})();
 </script>
 </body>
 </html>
