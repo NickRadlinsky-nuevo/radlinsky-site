@@ -164,6 +164,25 @@ body.nav-open .burger i{height:0;border-bottom:0;transform:rotate(45deg)}body.na
 .band .bp-old{display:block;color:var(--txt3);font-size:.95rem;margin-bottom:2px}
 
 /* schedule */
+.sch-top{margin-bottom:34px}.sch-top h2{margin-top:14px}
+.sch{display:grid;gap:34px}
+.sch-h{font-family:var(--head);font-weight:400;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0 0 14px 6px}
+.sch-m{display:grid;gap:10px}.sch-m .sch-h{margin-bottom:4px}
+.sch-r{display:grid;grid-template-columns:118px 1fr auto auto;gap:26px;align-items:center;padding:18px 26px;border-radius:20px;text-decoration:none;color:inherit;transition:border-color .3s,background .3s,transform .3s}
+.sch-r:hover{border-color:rgba(140,200,255,.35);background:rgba(140,200,255,.06);transform:translateY(-2px)}
+.sch-r:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.sch-d{line-height:1}.sch-d b{font-family:var(--head);font-weight:500;font-size:1.45rem;display:block;white-space:nowrap}
+.sch-d span{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--txt2);display:block;margin-top:7px}
+.sch-t b{font-family:var(--head);font-weight:400;font-size:1.08rem;line-height:1.3;display:block}
+.sch-t span{display:block;color:var(--txt2);font-size:.88rem;margin-top:6px}
+.sch-p{font-family:var(--head);font-weight:500;font-size:1.05rem;white-space:nowrap;text-align:right}
+.sch-p small{display:block;font-family:var(--sans);font-weight:400;font-size:.78rem;color:var(--amber);margin-top:5px}
+.sch-a{font-size:.88rem;color:var(--blue);white-space:nowrap;border:1px solid var(--bd);border-radius:999px;padding:10px 18px}
+.sch-r:hover .sch-a{border-color:var(--blue)}
+.sch-f{margin-top:26px;color:var(--txt2);font-size:.93rem;text-align:center}.sch-f a{color:var(--txt);white-space:nowrap}
+@media(max-width:860px){.sch-r{grid-template-columns:92px 1fr auto;gap:18px;padding:16px 20px}.sch-a{display:none}}
+@media(max-width:560px){.sch{gap:26px}.sch-r{grid-template-columns:76px 1fr;gap:6px 14px;padding:16px 18px;align-items:start}.sch-d b{font-size:1.15rem}.sch-d span{font-size:.66rem}.sch-t b{font-size:.98rem}.sch-p{grid-column:2;text-align:left;font-size:.98rem;margin-top:4px}.sch-p small{display:inline;margin:0 0 0 10px}}
+@media(prefers-reduced-motion:reduce){.sch-r{transition:none}.sch-r:hover{transform:none}}
 .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .card{overflow:hidden;display:flex;flex-direction:column;transition:transform .4s,border-color .4s,box-shadow .4s}
 .card:hover{transform:translateY(-4px);border-color:rgba(140,200,255,.35);box-shadow:0 30px 70px -40px rgba(140,200,255,.5)}
@@ -347,11 +366,41 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 </div></div></section><script>if(Date.now()>Date.parse('2026-12-31T21:59:59Z'))document.getElementById('ny7mk').remove()</script>
 
 <section id="schedule"><div class="wrap">
-  <h2 class="vh">Розклад курсів</h2>
-  <div class="gb" style="padding:34px 28px;text-align:center"><h3>Дати очних курсів 2027 року ще не оголошено</h3>
+  <div class="sch-top ru"><span class="eb">Полтава · навчальний центр «Аполлонія»</span><h2>Розклад курсів <span class="g">2027</span></h2></div>
+  <div class="sch">
+  <div class="sch-m ru"><h3 class="sch-h">Лютий</h3>
+    <a class="sch-r gb" href="kurs-ponomarenko-hudozhnya.html" data-end="2027-02-19"><span class="sch-d"><b>16–19</b><span>лютого</span></span><span class="sch-t"><b>Художня реставрація зубів</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">20 900&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-perednikh.html" data-end="2027-02-19"><span class="sch-d"><b>18–19</b><span>лютого</span></span><span class="sch-t"><b>Реставрація передніх та бокових зубів</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">13 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  <div class="sch-m ru"><h3 class="sch-h">Березень</h3>
+    <a class="sch-r gb" href="kurs-ponomarenko-hudozhnya.html" data-end="2027-03-11"><span class="sch-d"><b>8–11</b><span>березня</span></span><span class="sch-t"><b>Художня реставрація зубів</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">20 900&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-perednikh.html" data-end="2027-03-11"><span class="sch-d"><b>10–11</b><span>березня</span></span><span class="sch-t"><b>Реставрація передніх та бокових зубів</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">13 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-savosta-endodontiya.html" data-end="2027-03-27"><span class="sch-d"><b>27</b><span>березня</span></span><span class="sch-t"><b>Філософія успіху в ендодонтії</b><span>Наталія Савоста · Практичний майстер-клас</span></span><span class="sch-p">7 000&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  <div class="sch-m ru"><h3 class="sch-h">Квітень</h3>
+    <a class="sch-r gb" href="kurs-armuvannya.html" data-end="2027-04-03"><span class="sch-d"><b>3</b><span>квітня</span></span><span class="sch-t"><b>Скловолоконне армування</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">7 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-styrannya.html" data-end="2027-04-16"><span class="sch-d"><b>13–16</b><span>квітня</span></span><span class="sch-t"><b>Системна реконструкція висоти прикусу. Прямий метод</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">22 900&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-bleach.html" data-end="2027-04-17"><span class="sch-d"><b>17</b><span>квітня</span></span><span class="sch-t"><b>Бліч реставрація</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">7 500&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  <div class="sch-m ru"><h3 class="sch-h">Травень</h3>
+    <a class="sch-r gb" href="kurs-ponomarenko-hudozhnya.html" data-end="2027-05-21"><span class="sch-d"><b>18–21</b><span>травня</span></span><span class="sch-t"><b>Художня реставрація зубів</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">20 900&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-perednikh.html" data-end="2027-05-21"><span class="sch-d"><b>20–21</b><span>травня</span></span><span class="sch-t"><b>Реставрація передніх та бокових зубів</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">13 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  <div class="sch-m ru"><h3 class="sch-h">Червень</h3>
+    <a class="sch-r gb" href="kurs-ponomarenko-hudozhnya.html" data-end="2027-06-18"><span class="sch-d"><b>15–18</b><span>червня</span></span><span class="sch-t"><b>Художня реставрація зубів</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">20 900&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-perednikh.html" data-end="2027-06-18"><span class="sch-d"><b>17–18</b><span>червня</span></span><span class="sch-t"><b>Реставрація передніх та бокових зубів</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">13 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  <div class="sch-m ru"><h3 class="sch-h">Липень</h3>
+    <a class="sch-r gb" href="kurs-ponomarenko-hudozhnya.html" data-end="2027-07-16"><span class="sch-d"><b>13–16</b><span>липня</span></span><span class="sch-t"><b>Художня реставрація зубів</b><span>Ольга Пономаренко · Чотириденний клінічно-фантомний курс</span></span><span class="sch-p">20 900&nbsp;грн<small>інтернам −15%</small></span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+    <a class="sch-r gb" href="kurs-ponomarenko-perednikh.html" data-end="2027-07-16"><span class="sch-d"><b>15–16</b><span>липня</span></span><span class="sch-t"><b>Реставрація передніх та бокових зубів</b><span>Ольга Пономаренко · Майстер-курс з роботою на фантомах</span></span><span class="sch-p">13 500&nbsp;грн</span><span class="sch-a" aria-hidden="true">Програма →</span></a>
+  </div>
+  </div>
+  <div class="gb sch-none" hidden style="padding:34px 28px;text-align:center"><h3>Нові дати очних курсів ще не оголошено</h3>
   <p style="margin:12px 0 20px">Зателефонуйте — підкажемо, коли плануємо наступний курс у Полтаві.</p>
   <a class="btn btn-o" href="tel:+380661918300">+38 (066) 191-83-00</a></div>
+  <p class="sch-f">Запис і запитання: <a href="tel:+380661918300">+38 (066) 191-83-00</a></p>
 </div></section>
+<script>/* розклад: курс зникає наступного дня після закінчення (за Києвом); ?now=2027-03-12 для перевірки */(function(){var q=/[?&]now=(\d{4}-\d\d-\d\d)/.exec(location.search),t=q?q[1]:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Kyiv'}).format(new Date()),n=0;document.querySelectorAll('.sch-m').forEach(function(m){var k=0;m.querySelectorAll('.sch-r').forEach(function(r){if(r.dataset.end<t)r.remove();else k++});if(!k)m.remove();n+=k});if(!n){document.querySelector('.sch-none').hidden=false;document.querySelector('.sch-f').remove()}})()</script>
 
 <section id="online" style="padding-top:20px"><div class="wrap">
   <div class="on gb lit ru">
