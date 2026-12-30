@@ -431,7 +431,7 @@ if(c&&en&&'IntersectionObserver' in window){
   var end=0;
   function paint(){ // ціна за датою; о півночі викликається ще раз, щоб відкрита сторінка не лишилась зі старою ціною
   var now=Date.now();
-  var NOV_END=Date.parse('2026-12-06T21:59:59Z'), DEC_END=Date.parse('2026-12-31T21:59:59Z');
+  var NOV_END=Date.parse('2026-12-06T21:59:59Z'), DEC_END=Date.parse('2026-12-29T21:59:59Z') /* 30.12: ціна 5 999 увімкнена на день раніше, на прохання власника */;
   var mode=q.get('mode')|| (now<=NOV_END?'nov': now<=DEC_END?'dec':'full');
   var S={
     nov:{price:'3 890',old:'8 000 грн',until:'до 6 грудня включно',end:NOV_END,pay:'https://secure.wayforpay.com/payment/s848e592d18c7',eyebrow:'Акцію продовжено до 6 грудня · −51%',sticky:'до 6 грудня'},
