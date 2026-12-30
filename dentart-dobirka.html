@@ -137,11 +137,19 @@ fbq('track', 'PageView');
     .lm-form h2{font-family:var(--display);font-weight:400;font-size:24px;line-height:1.25;margin-bottom:10px}
     .lm-form p{color:rgba(247,244,236,.7);font-size:14.5px;line-height:1.55;margin-bottom:22px}
     .lm-form label{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-bright);margin-bottom:7px}
-    .lm-form input{width:100%;padding:13px 14px;border:1px solid rgba(247,244,236,.22);background:rgba(247,244,236,.06);color:var(--enamel);font:inherit;font-size:15px;border-radius:2px;margin-bottom:16px}
+    .lm-form input{width:100%;padding:13px 14px;border:1px solid rgba(247,244,236,.22);background:rgba(247,244,236,.06);color:var(--enamel);font:inherit;font-size:16px;border-radius:2px;margin-bottom:16px}
     .lm-form input:focus{outline:none;border-color:var(--brass-bright)}
     .lm-form button{width:100%;padding:15px;border:0;border-radius:2px;background:var(--brass);color:var(--petrol-deep);font:inherit;font-weight:700;font-size:15px;letter-spacing:.02em;cursor:pointer;transition:.25s var(--ease)}
     .lm-form button:hover{background:var(--brass-bright)}
     .lm-note{font-size:12.5px;color:rgba(247,244,236,.5);margin:14px 0 0;line-height:1.5}
+    .lm-form button:disabled{opacity:.6;cursor:default}
+    .lm-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+    .lm-msg{display:none;margin:0 0 20px;padding:18px 20px;border:1px solid rgba(140,200,255,.34);border-radius:16px;background:rgba(140,200,255,.07);font-size:15.5px;line-height:1.6;color:var(--ink);scroll-margin-top:110px}
+    .lm-msg.lm-bad{border-color:rgba(243,182,106,.45);background:rgba(243,182,106,.07)}
+    .lm-msg:target,.lm-msg.on{display:block}
+    .lm-msg b{font-weight:600;overflow-wrap:anywhere}
+    .lm-msg a,.lm-msg button{color:var(--blue,#8CC8FF);text-decoration:underline;text-underline-offset:3px}
+    .lm-form .lm-msg button{display:inline;width:auto;padding:0;border:0;background:none!important;color:var(--blue,#8CC8FF)!important;font:inherit;font-weight:400;border-radius:0!important;box-shadow:none}
     .lm-cover{margin-top:26px;border:1px solid var(--line);border-radius:3px;overflow:hidden;background:var(--porcelain)}
     .lm-cover img{width:100%;height:auto}
     @media(max-width:900px){.lm-grid{grid-template-columns:1fr;gap:34px}.lm-form{position:static}}
@@ -184,17 +192,19 @@ fbq('track', 'PageView');
             <div class="lm-form">
               <h2>Надішлемо добірку на пошту</h2>
               <p>Вкажіть імʼя та e-mail — і за хвилину лист із PDF буде у вашій скриньці.</p>
-              <!-- ▼▼▼ СЮДИ ВСТАВИТИ КОД ФОРМИ SENDPULSE ▼▼▼
-                   Поки код не вставлено, працює запасний варіант нижче (лист на пошту центру). -->
-              <form id="lm-fallback" onsubmit="return lmSend(event)">
+              <!-- Форма надсилає лист із PDF через /api/dobirka (functions/api/dobirka.js). Працює і без скриптів. -->
+              <div class="lm-msg" id="lm-ok" role="status">Лист із добіркою надіслано<span id="lm-to-w" hidden> на <b id="lm-to"></b></span>. Зазвичай він приходить за хвилину. Якщо не бачите його, загляньте в&nbsp;«Спам» або «Промоакції».<span id="lm-again-w" hidden><br><button type="button" id="lm-again">Вказати іншу адресу</button></span></div>
+              <div class="lm-msg lm-bad" id="lm-bad-email" role="alert">Перевірте, будь ласка, адресу: схоже, у ній є помилка.</div>
+              <div class="lm-msg lm-bad" id="lm-bad-send" role="alert">Лист зараз не надсилається, тому ось добірка одразу: <a href="files/dentart-dobirka-restavratsiia-za-rozrakhunkom.pdf" target="_blank" rel="noopener">відкрити PDF</a>.</div>
+              <form id="lm-form" action="/api/dobirka" method="post">
                 <label for="lm-name">Імʼя</label>
-                <input id="lm-name" name="name" type="text" required autocomplete="given-name">
+                <input id="lm-name" name="name" type="text" required maxlength="40" autocomplete="given-name">
                 <label for="lm-email">E-mail</label>
-                <input id="lm-email" name="email" type="email" required autocomplete="email">
+                <input id="lm-email" name="email" type="email" required maxlength="120" autocomplete="email" inputmode="email" spellcheck="false">
+                <div class="lm-hp" aria-hidden="true"><label for="lm-web">Не заповнюйте це поле</label><input id="lm-web" name="website" type="text" tabindex="-1" autocomplete="off"></div>
                 <button type="submit">Отримати добірку</button>
               </form>
-              <!-- ▲▲▲ КІНЕЦЬ СЛОТА ФОРМИ ▲▲▲ -->
-              <p class="lm-note">Надсилаємо лише матеріали журналу «ДентАрт» і анонси курсів. Відписатися можна будь-коли.</p>
+              <p class="lm-note">Надсилаємо лише матеріали журналу «ДентАрт» і анонси курсів. Відписатися можна будь-коли. <a href="politika-konfidentsiynosti.html" style="color:inherit;text-decoration:underline">Політика конфіденційності</a></p>
             </div>
             <div class="lm-cover">
               <img src="images/dobirka-cover.jpg" alt="Обкладинка добірки «Реставрація за розрахунком»" loading="lazy" decoding="async">
@@ -205,15 +215,31 @@ fbq('track', 'PageView');
     </section>
   </main>
   <script>
-    function lmSend(e){
-      e.preventDefault();
-      var n=document.getElementById('lm-name').value.trim();
-      var m=document.getElementById('lm-email').value.trim();
-      var s=encodeURIComponent('Добірка «Реставрація за розрахунком»');
-      var b=encodeURIComponent('Доброго дня! Прошу надіслати PDF-добірку.\n\nІмʼя: '+n+'\nE-mail: '+m);
-      window.location.href='mailto:nickolay@radlinsky.com.ua?subject='+s+'&body='+b;
-      return false;
-    }
+  (function(){
+    var f=document.getElementById('lm-form'), $=function(id){return document.getElementById(id)}, busy=false;
+    if(!f||!window.fetch) return;
+    var btn=f.querySelector('button[type=submit]'), label=btn.textContent;
+    function show(id){['lm-ok','lm-bad-email','lm-bad-send'].forEach(function(x){$(x).classList.toggle('on',x===id)});
+      if(id&&$(id).getBoundingClientRect().top<90) $(id).scrollIntoView({block:'start'});}
+    function wait(on){busy=on;btn.disabled=on;btn.textContent=on?'Надсилаємо…':label;}
+    f.addEventListener('submit',function(e){
+      e.preventDefault(); if(busy) return;
+      var mail=f.email.value.trim(); show(null); wait(true);
+      var c=window.AbortController?new AbortController():null, t=c&&setTimeout(function(){c.abort()},20000);
+      fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},signal:c?c.signal:undefined,
+        body:JSON.stringify({name:f.name.value,email:mail,website:f.website.value})})
+      .then(function(r){return r.json()})
+      .then(function(d){
+        clearTimeout(t); wait(false);
+        if(!d.ok){show(d.error==='email'?'lm-bad-email':'lm-bad-send');if(d.error==='email')f.email.focus();return;}
+        $('lm-to').textContent=mail; $('lm-to-w').hidden=false; $('lm-again-w').hidden=false; f.hidden=true; show('lm-ok');
+        try{gtag('event','generate_lead',{method:'dobirka'})}catch(_){}
+        try{fbq('track','Lead',{content_name:'Добірка «Реставрація за розрахунком»'})}catch(_){}
+      })
+      .catch(function(){clearTimeout(t);wait(false);show('lm-bad-send');});
+    });
+    $('lm-again').addEventListener('click',function(){f.hidden=false;show(null);f.email.value='';f.email.focus();});
+  })();
   </script>
   <footer class="bx-foot"><div class="bx-wrap">
   <div class="bx-ft">
