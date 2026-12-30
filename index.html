@@ -312,6 +312,17 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 .hero h1 .wm{display:block;height:30px;width:auto;margin-bottom:30px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media(max-width:720px){.hero h1 .wm{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip:rect(0 0 0 0)}}
+/* >>> перший екран і картки курсів (_redesign/rozklad_2027_home.py) */
+.hero h1{font-size:clamp(2rem,3.7vw,3.4rem);line-height:1.13}.hero h1 .ln{display:block;width:max-content}
+.hero .cta .btn{justify-content:space-between;gap:16px}.hero .cta .btn i{font-style:normal;font-weight:500;opacity:.78;white-space:nowrap}
+.hero .cta .btn-o i{color:var(--amber);opacity:1}
+.chip .n{white-space:nowrap}
+.more{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:16px}
+.more span{font-size:.84rem;color:var(--txt2);margin-right:2px}
+.more b{font-weight:500;font-size:.82rem;line-height:1;color:var(--txt);border:1px solid rgba(140,200,255,.32);background:rgba(140,200,255,.07);border-radius:999px;padding:8px 11px;white-space:nowrap}
+@media(max-width:720px){.hero h1{font-size:clamp(1.2rem,6.7vw,2.6rem);line-height:1.16}.hero .cta .btn{justify-content:space-between;padding:16px 24px}.chip{flex-direction:column;align-items:flex-start;gap:7px;padding:14px 16px}.chip .n{font-size:1.45rem}.chip .l{max-width:none}}
+@media(max-width:359px){.ph-chip{right:-36px}}
+/* <<< */
 </style>
     </head>
     <body>
@@ -329,10 +340,10 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 <main id="top">
 <section class="hero" id="content"><div class="wrap hero-grid">
   <div class="hero-tx">
-    <h1><img class="wm" src="img/apollonia-wordmark-gold.png" alt="Аполлонія" width="467" height="64"><span class="vh"> — </span>Стоматологічні курси та семінари <span class="g">з балами БПР</span></h1>
-    <p class="lede">Ваші пацієнти будуть дякувати вам щоранку! Станьте стоматологом, якого радять і до якого повертаються знову і знову.</p>
-    <div class="cta"><a class="btn btn-g" href="#schedule">Розклад курсів</a><a class="btn btn-o" href="kurs-online.html">Онлайн майстер-курс</a></div>
-    <div class="chips"><div class="chip gb"><span class="n g">30</span><span class="l">років у практиці</span></div><div class="chip gb"><span class="n g">БПР</span><span class="l">бали за кожен курс</span></div></div>
+    <h1><img class="wm" src="img/apollonia-wordmark-gold.png" alt="Аполлонія" width="467" height="64"><span class="vh"> — </span><span class="ln">Художня реставрація</span> <span class="ln">зубів за&nbsp;системою</span> <span class="ln g">Сергія Радлінського</span></h1>
+    <p class="lede">Практичні курси в&nbsp;Полтаві та&nbsp;онлайн-курс на&nbsp;60&nbsp;годин. З&nbsp;балами БПР.</p>
+    <div class="cta"><a class="btn btn-g" href="#schedule"><span>Курси в&nbsp;Полтаві</span> <i id="pmin">від 7&nbsp;000&nbsp;грн</i></a><a class="btn btn-o" href="kurs-online.html"><span>Онлайн-курс</span> <i>5&nbsp;999&nbsp;грн</i></a></div>
+    <div class="chips"><div class="chip gb"><span class="n g">30+</span><span class="l">років практики</span></div><div class="chip gb"><span class="n g">3&nbsp;000+</span><span class="l">лікарів навчалися онлайн</span></div></div>
   </div>
   <div class="hero-ph">
     <div class="portrait"><img src="img/home-hero-radlinsky.webp" srcset="img/home-hero-radlinsky-600.webp 600w, img/home-hero-radlinsky.webp 1100w" sizes="(max-width:720px) 236px, (max-width:1000px) 42vw, 470px" alt="Сергій Радлінський — засновник навчального центру «Аполлонія»" width="1100" height="1650" fetchpriority="high"></div>
@@ -348,96 +359,58 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 
 <section id="schedule"><div class="wrap">
   <h2 class="vh">Розклад курсів 2027</h2>
-  <div class="cards"><article class="card gb ru" data-end="2027-02-19">
-  <div class="cv"><img src="img/home-cover-pon-hero2.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>16–19</b><span>лютого</span></div><span class="bpr">+60 балів БПР</span></div>
+  <div class="cards"><article class="card gb ru" data-start="2027-02-16" data-end="2027-02-19" data-price="20900">
+  <div class="cv"><img src="img/home-cover-2027-hudozhnya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>16–19</b><span>лютого</span></div><span class="bpr">+60 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20 900 грн, інтернам −15%</div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів», 16–19 лютого</span> →</a>
+    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20&nbsp;900&nbsp;грн, інтернам −15%</div><div class="more"><span>Ще дати:</span><b data-start="2027-03-08" data-end="2027-03-11">8–11&nbsp;березня</b><b data-start="2027-05-18" data-end="2027-05-21">18–21&nbsp;травня</b><b data-start="2027-06-15" data-end="2027-06-18">15–18&nbsp;червня</b><b data-start="2027-07-13" data-end="2027-07-16">13–16&nbsp;липня</b></div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів»</span> →</a>
   </div>
-</article><article class="card gb ru d1" data-end="2027-02-19">
-  <div class="cv"><img src="img/home-cover-endo-gal.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>18–19</b><span>лютого</span></div><span class="bpr">+30 балів БПР</span></div>
+</article><article class="card gb ru d1" data-start="2027-02-18" data-end="2027-02-19" data-price="13500">
+  <div class="cv"><img src="img/home-cover-2027-perednikh.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>18–19</b><span>лютого</span></div><span class="bpr">+30 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">Практичний курс · 13 500 грн</div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів», 18–19 лютого</span> →</a>
+    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">2-денний практичний курс · 13&nbsp;500&nbsp;грн</div><div class="more"><span>Ще дати:</span><b data-start="2027-03-10" data-end="2027-03-11">10–11&nbsp;березня</b><b data-start="2027-05-20" data-end="2027-05-21">20–21&nbsp;травня</b><b data-start="2027-06-17" data-end="2027-06-18">17–18&nbsp;червня</b><b data-start="2027-07-15" data-end="2027-07-16">15–16&nbsp;липня</b></div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів»</span> →</a>
   </div>
-</article><article class="card gb ru" data-end="2027-03-11">
-  <div class="cv"><img src="img/home-cover-pon-1.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>8–11</b><span>березня</span></div><span class="bpr">+60 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20 900 грн, інтернам −15%</div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів», 8–11 березня</span> →</a>
-  </div>
-</article><article class="card gb ru d1" data-end="2027-03-11">
-  <div class="cv"><img src="img/home-cover-pon-clinic.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>10–11</b><span>березня</span></div><span class="bpr">+30 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">Практичний курс · 13 500 грн</div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів», 10–11 березня</span> →</a>
-  </div>
-</article><article class="card gb ru" data-end="2027-03-27">
+</article><article class="card gb ru" data-start="2027-03-27" data-end="2027-03-27" data-price="7000">
   <div class="cv"><img src="img/home-cover-savosta-endo.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>27</b><span>березня</span></div><span class="bpr">+15 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-savosta.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Наталія Савоста</b><span>Полтава</span></div></div>
-    <h3>Філософія успіху в ендодонтії</h3><div class="k">Практичний курс · 7 000 грн</div><p>Практичний хендс-он майстер-клас: 3D-анатомія, сучасні ротаційні системи, якісна обтурація. Від теорії до практики на фантомах і видалених зубах. Навчіться контролювати кожен етап ендодонтичного лікування.</p><a class="btn btn-o" href="kurs-savosta-endodontiya.html">Програма<span class="vh"> курсу «Філософія успіху в ендодонтії», 27 березня</span> →</a>
+    <h3>Філософія успіху в ендодонтії</h3><div class="k">Практичний курс · 7&nbsp;000&nbsp;грн</div><p>Практичний хендс-он майстер-клас: 3D-анатомія, сучасні ротаційні системи, якісна обтурація. Від теорії до практики на фантомах і видалених зубах. Навчіться контролювати кожен етап ендодонтичного лікування.</p><a class="btn btn-o" href="kurs-savosta-endodontiya.html">Програма<span class="vh"> курсу «Філософія успіху в ендодонтії»</span> →</a>
   </div>
-</article><article class="card gb ru d1" data-end="2027-04-03">
-  <div class="cv"><img src="img/home-cover-pon-bleach.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>3</b><span>квітня</span></div><span class="bpr">+10 балів БПР</span></div>
+</article><article class="card gb ru d1" data-start="2027-04-03" data-end="2027-04-03" data-price="7500">
+  <div class="cv"><img src="img/home-cover-2027-armuvannya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>3</b><span>квітня</span></div><span class="bpr">+10 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Скловолоконне армування композитних реставрацій</h3><div class="k">Практичний курс · 7 500 грн</div><p>Це практичний курс, який навчить вас працювати зі скловолокном — матеріалом, що відкрив нову еру в адгезивній стоматології. Ви дізнаєтесь, як відновлювати зуби після ендо, створювати естетичні армувальні конструкції та відновлювати зруйновані зуби на корені.</p><a class="btn btn-o" href="kurs-armuvannya.html">Програма<span class="vh"> курсу «Скловолоконне армування композитних реставрацій», 3 квітня</span> →</a>
+    <h3>Скловолоконне армування композитних реставрацій</h3><div class="k">Практичний курс · 7&nbsp;500&nbsp;грн</div><p>Це практичний курс, який навчить вас працювати зі скловолокном — матеріалом, що відкрив нову еру в адгезивній стоматології. Ви дізнаєтесь, як відновлювати зуби після ендо, створювати естетичні армувальні конструкції та відновлювати зруйновані зуби на корені.</p><a class="btn btn-o" href="kurs-armuvannya.html">Програма<span class="vh"> курсу «Скловолоконне армування композитних реставрацій»</span> →</a>
   </div>
-</article><article class="card gb ru" data-end="2027-04-16">
-  <div class="cv"><img src="img/home-cover-pon-team.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>13–16</b><span>квітня</span></div><span class="bpr">+60 балів БПР</span></div>
+</article><article class="card gb ru" data-start="2027-04-13" data-end="2027-04-16" data-price="22900">
+  <div class="cv"><img src="img/home-cover-2027-styrannya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>13–16</b><span>квітня</span></div><span class="bpr">+60 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Системна реконструкція висоти прикусу. Прямий метод</h3><div class="k">4-денний клініко-практичний курс · 22 900 грн</div><p>Після курсу лікар зможе: системно планувати лікування стирання зубів, відновлювати висоту прикусу прямими реставраціями, виконувати реставрацію бічних і фронтальних зубів за чітким протоколом, інтегрувати реставрації в оклюзію та прогнозувати результат.</p><a class="btn btn-o" href="kurs-ponomarenko-styrannya.html">Програма<span class="vh"> курсу «Системна реконструкція висоти прикусу. Прямий метод», 13–16 квітня</span> →</a>
+    <h3>Системна реконструкція висоти прикусу. Прямий метод</h3><div class="k">4-денний клініко-практичний курс · 22&nbsp;900&nbsp;грн</div><p>Після курсу лікар зможе: системно планувати лікування стирання зубів, відновлювати висоту прикусу прямими реставраціями, виконувати реставрацію бічних і фронтальних зубів за чітким протоколом, інтегрувати реставрації в оклюзію та прогнозувати результат.</p><a class="btn btn-o" href="kurs-ponomarenko-styrannya.html">Програма<span class="vh"> курсу «Системна реконструкція висоти прикусу. Прямий метод»</span> →</a>
   </div>
-</article><article class="card gb ru d1" data-end="2027-04-17">
+</article><article class="card gb ru d1" data-start="2027-04-17" data-end="2027-04-17" data-price="7500">
   <div class="cv"><img src="img/home-cover-pon-bleach.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>17</b><span>квітня</span></div><span class="bpr">+15 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Реставрація зубів з Bleach-ефектом</h3><div class="k">Клінічно-практичний курс · 7 500 грн, інтернам −15%</div><p>Тактика і протокол ведення пацієнтів із запитом на відбілені зуби: колірна конструкція, ефект-фарби, дво- і тришарова реставрація за типом вініра при дисколоритах.</p><a class="btn btn-o" href="kurs-ponomarenko-bleach.html">Програма<span class="vh"> курсу «Реставрація зубів з Bleach-ефектом», 17 квітня</span> →</a>
-  </div>
-</article><article class="card gb ru" data-end="2027-05-21">
-  <div class="cv"><img src="img/home-cover-pon-hero2.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>18–21</b><span>травня</span></div><span class="bpr">+60 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20 900 грн, інтернам −15%</div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів», 18–21 травня</span> →</a>
-  </div>
-</article><article class="card gb ru d1" data-end="2027-05-21">
-  <div class="cv"><img src="img/home-cover-endo-gal.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>20–21</b><span>травня</span></div><span class="bpr">+30 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">Практичний курс · 13 500 грн</div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів», 20–21 травня</span> →</a>
-  </div>
-</article><article class="card gb ru" data-end="2027-06-18">
-  <div class="cv"><img src="img/home-cover-pon-1.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>15–18</b><span>червня</span></div><span class="bpr">+60 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20 900 грн, інтернам −15%</div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів», 15–18 червня</span> →</a>
-  </div>
-</article><article class="card gb ru d1" data-end="2027-06-18">
-  <div class="cv"><img src="img/home-cover-pon-clinic.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>17–18</b><span>червня</span></div><span class="bpr">+30 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">Практичний курс · 13 500 грн</div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів», 17–18 червня</span> →</a>
-  </div>
-</article><article class="card gb ru" data-end="2027-07-16">
-  <div class="cv"><img src="img/home-cover-pon-hero2.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>13–16</b><span>липня</span></div><span class="bpr">+60 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20 900 грн, інтернам −15%</div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів», 13–16 липня</span> →</a>
-  </div>
-</article><article class="card gb ru d1" data-end="2027-07-16">
-  <div class="cv"><img src="img/home-cover-endo-gal.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>15–16</b><span>липня</span></div><span class="bpr">+30 балів БПР</span></div>
-  <div class="cb">
-    <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
-    <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">Практичний курс · 13 500 грн</div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів», 15–16 липня</span> →</a>
+    <h3>Реставрація зубів з Bleach-ефектом</h3><div class="k">Клінічно-практичний курс · 7&nbsp;500&nbsp;грн, інтернам −15%</div><p>Тактика і протокол ведення пацієнтів із запитом на відбілені зуби: колірна конструкція, ефект-фарби, дво- і тришарова реставрація за типом вініра при дисколоритах.</p><a class="btn btn-o" href="kurs-ponomarenko-bleach.html">Програма<span class="vh"> курсу «Реставрація зубів з Bleach-ефектом»</span> →</a>
   </div>
 </article></div>
   <div class="gb sch-none" hidden style="padding:34px 28px;text-align:center"><h3>Нові дати очних курсів ще не оголошено</h3>
   <p style="margin:12px 0 20px">Зателефонуйте — підкажемо, коли плануємо наступний курс у Полтаві.</p>
   <a class="btn btn-o" href="tel:+380661918300">+38 (066) 191-83-00</a></div>
 </div></section>
-<script>/* розклад: картка зникає наступного дня після закінчення курсу (за Києвом); ?now=2027-03-12 для перевірки */(function(){var q=/[?&]now=(\d{4}-\d\d-\d\d)/.exec(location.search),t=q?q[1]:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Kyiv'}).format(new Date()),n=0;document.querySelectorAll('#schedule .card').forEach(function(r){if(r.dataset.end<t)r.remove();else n++});if(!n)document.querySelector('.sch-none').hidden=false})()</script>
+<script>/* розклад (за Києвом): дата зникає наступного дня після закінчення курсу, на фото стає наступна, картки стоять за найближчою датою, курс без дат ховається; найменша ціна на кнопці першого екрана рахується з карток. ?now=2027-03-12 для перевірки */
+(function(){var q=/[?&]now=(\d{4}-\d\d-\d\d)/.exec(location.search),t=q?q[1]:new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Kiev'}).format(new Date()),box=document.querySelector('#schedule .cards'),L=[];
+[].forEach.call(box.querySelectorAll('.card'),function(c){
+var m=c.querySelector('.more'),P=m?[].filter.call(m.querySelectorAll('b'),function(b){return b.dataset.end>=t||(b.remove(),false)}):[];
+if(c.dataset.end<t){var n=P.shift();if(!n){c.remove();return}
+var w=n.textContent.split('\u00a0');c.querySelector('.date b').textContent=w[0];c.querySelector('.date span').textContent=w[1];c.dataset.start=n.dataset.start;c.dataset.end=n.dataset.end;n.remove()}
+if(m){if(!P.length)m.remove();else if(P.length<2)m.firstChild.textContent='Ще дата:'}
+L.push(c)});
+L.sort(function(a,b){return a.dataset.start<b.dataset.start?-1:a.dataset.start>b.dataset.start?1:0}).forEach(function(c,i){c.classList.toggle('d1',i%2>0);box.appendChild(c)});
+var e=document.getElementById('pmin');if(L.length)e.textContent='від '+String(Math.min.apply(null,L.map(function(c){return +c.dataset.price}))).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0грн';else{e.remove();document.querySelector('.sch-none').hidden=false}
+})()</script>
 
 <section id="online" style="padding-top:20px"><div class="wrap">
   <div class="on gb lit ru">
