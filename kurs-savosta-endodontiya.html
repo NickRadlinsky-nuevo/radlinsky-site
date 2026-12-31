@@ -689,6 +689,7 @@ fbq('track', 'PageView');
   </style>  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/b-site.css">
   <noscript><style>.ru{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="stylesheet" href="assets/video.css">
 </head>
 <body data-bx="kurs-savosta-endodontiya">
   <a class="bx-skip" href="#bx-main">Перейти до змісту</a>
@@ -730,6 +731,26 @@ fbq('track', 'PageView');
       </div>
     </div>
   </section>
+
+<!-- video:start -->
+  <section class="cp-sec vd" id="video" data-go="#enroll|Записатися на курс">
+    <div class="wrap">
+      <div class="ru"><span class="eyebrow">Дві хвилини</span><h2 class="cp-h">Відео про курс</h2></div>
+      <div class="vd-g ru">
+        <a class="vd-c" href="video/endo-1.mp4" data-v="video/endo-1-v.mp4" data-n="Філософія успіху в ендодонтії">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/endo-1-v.webp" width="500" height="889"><img src="video/endo-1.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:50</span></span>
+          <span class="vd-t">Філософія успіху в ендодонтії</span>
+          <span class="vd-s">Історія одного зуба і програма дня</span>
+        </a>
+        <a class="vd-c" href="video/endo-2.mp4" data-v="video/endo-2-v.mp4" data-n="Після ендо — тільки коронка?">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/endo-2-v.webp" width="500" height="889"><img src="video/endo-2.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:57</span></span>
+          <span class="vd-t">Після ендо — тільки коронка?</span>
+          <span class="vd-s">З лекції Сергія Радлінського</span>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- video:end -->
 
   <section class="cp-sec">
     <div class="wrap cp-two">
@@ -894,5 +915,6 @@ if(c&&en&&'IntersectionObserver' in window){
  new IntersectionObserver(function(x){vis=x[0].isIntersecting;up()}).observe(en);}
 })();
 </script>
+<script src="assets/video.js" defer></script>
 </body>
 </html>

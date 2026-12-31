@@ -689,6 +689,7 @@ fbq('track', 'PageView');
   </style>  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="assets/b-site.css">
   <noscript><style>.ru{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="stylesheet" href="assets/video.css">
 </head>
 <body data-bx="kurs-ponomarenko-perednikh">
   <a class="bx-skip" href="#bx-main">Перейти до змісту</a>
@@ -734,6 +735,26 @@ fbq('track', 'PageView');
       </div>
     </div>
   </section>
+
+<!-- video:start -->
+  <section class="cp-sec vd" id="video" data-go="#enroll|Записатися на курс">
+    <div class="wrap">
+      <div class="ru"><span class="eyebrow">Дві хвилини</span><h2 class="cp-h">Відео про курс</h2></div>
+      <div class="vd-g ru">
+        <a class="vd-c" href="video/perednikh-1.mp4" data-v="video/perednikh-1-v.mp4" data-n="Реставрація передніх та бічних зубів">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/perednikh-1-v.webp" width="500" height="889"><img src="video/perednikh-1.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:55</span></span>
+          <span class="vd-t">Реставрація передніх та бічних зубів</span>
+          <span class="vd-s">Ольга Пономаренко запрошує на курс</span>
+        </a>
+        <a class="vd-c" href="video/perednikh-2.mp4" data-v="video/perednikh-2-v.mp4" data-n="Фісури не малюють. А що роблять?">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/perednikh-2-v.webp" width="500" height="889"><img src="video/perednikh-2.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:59</span></span>
+          <span class="vd-t">Фісури не малюють. А що роблять?</span>
+          <span class="vd-s">З лекції Сергія Радлінського</span>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- video:end -->
 
   <section class="cp-sec">
     <div class="wrap cp-two">
@@ -901,5 +922,6 @@ if(c&&en&&'IntersectionObserver' in window){
  new IntersectionObserver(function(x){vis=x[0].isIntersecting;up()}).observe(en);}
 })();
 </script>
+<script src="assets/video.js" defer></script>
 </body>
 </html>

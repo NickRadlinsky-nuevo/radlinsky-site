@@ -690,7 +690,8 @@ fbq('track', 'PageView');
     .find-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
     .find-grid img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;border:1px solid var(--line);display:block}
     @media(max-width:820px){.find-grid{grid-template-columns:1fr}}
-  </style></head>
+  </style><link rel="stylesheet" href="assets/video.css">
+</head>
 <body>
   <header class="site">
     <div class="wrap nav">
@@ -739,6 +740,26 @@ fbq('track', 'PageView');
       </div>
     </div>
   </section>
+
+<!-- video:start -->
+  <section class="cp-sec vd" id="video" data-go="#enroll|Записатися на курс">
+    <div class="wrap">
+      <div class="ru"><span class="eyebrow">Дві хвилини</span><h2 class="cp-h">Відео про курс</h2></div>
+      <div class="vd-g ru">
+        <a class="vd-c" href="video/armuvannya-1.mp4" data-v="video/armuvannya-1-v.mp4" data-n="Скловолоконне армування композитних реставрацій">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/armuvannya-1-v.webp" width="500" height="889"><img src="video/armuvannya-1.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:57</span></span>
+          <span class="vd-t">Скловолоконне армування композитних реставрацій</span>
+          <span class="vd-s">Ольга Пономаренко запрошує на курс</span>
+        </a>
+        <a class="vd-c" href="video/armuvannya-2.mp4" data-v="video/armuvannya-2-v.mp4" data-n="Навіщо зубу скляний пояс?">
+          <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/armuvannya-2-v.webp" width="500" height="889"><img src="video/armuvannya-2.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>0:59</span></span>
+          <span class="vd-t">Навіщо зубу скляний пояс?</span>
+          <span class="vd-s">З майстер-класу Сергія Радлінського</span>
+        </a>
+      </div>
+    </div>
+  </section>
+<!-- video:end -->
 
   <section class="cp-sec">
     <div class="wrap cp-two">
@@ -884,5 +905,6 @@ fbq('track', 'PageView');
     }else{document.querySelectorAll('.ru').forEach(el=>el.classList.add('in'));}
   </script>
   <script src="https://tally.so/widgets/embed.js" defer></script>
+<script src="assets/video.js" defer></script>
 </body>
 </html>
