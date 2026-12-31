@@ -10,7 +10,7 @@
     document.body.appendChild(d); v=d.querySelector('video'); go=d.querySelector('a');
     d.querySelector('button').onclick=go.onclick=function(){d.close()};
     d.onclick=function(e){ if(e.target===d||e.target===d.firstChild) d.close() };
-    d.addEventListener('close',function(){ v.pause(); v.removeAttribute('src'); v.load(); document.documentElement.classList.remove('vd-on') });
+    d.addEventListener('close',function(){ if(d.open) return; /* подія закриття приходить із запізненням: ролик уже могли відкрити знову */ v.pause(); v.removeAttribute('src'); v.load(); document.documentElement.classList.remove('vd-on') });
     v.addEventListener('playing',function(){ if(!seen){seen=1;stat('video_start')} });
     v.addEventListener('ended',function(){ stat('video_complete') });
   }
