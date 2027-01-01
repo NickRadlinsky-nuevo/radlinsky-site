@@ -76,7 +76,7 @@ p,li,td{color:inherit}
   border-radius:var(--bx-r)!important;border-color:var(--line)!important;background-color:var(--bx-card)}
 img{border-radius:inherit}
 .cp-banner,.cp-banner img,.cp-gallery img,.case-gal img,.lect-photo,.lect-photo img,.cp-lect-photo,.cp-lect-photo img,.lm-cover,.lm-cover img{border-radius:18px!important}
-.chip,.pill,.d,.cp-day,.cp-date,.balls-pill,.cc-num{border-radius:999px!important}
+.chip,.pill,.d,.cp-date,.balls-pill,.cc-num{border-radius:999px!important}
 .pill.few,.balls-pill,[style*="#7a5a23"]{color:var(--bx-amber)!important;background:rgba(243,182,106,.12)!important}
 .crumb,.cp-crumb{color:var(--ink-faint)!important}
 .crumb a:hover,.cp-crumb a:hover{color:var(--ink)!important}
@@ -167,7 +167,7 @@ footer.site{display:none!important}
   .cp-hero .cgrid{gap:24px!important;margin-top:12px!important}
   .cp-cta{gap:10px!important}
   .cp-cta .btn{flex:1 1 100%;text-align:center;justify-content:center}
-  .cp-facts{margin-top:32px!important;padding:24px 0!important;gap:18px!important}
+  .cp-facts{margin-top:32px!important;padding:24px 0!important;gap:12px!important}
 }
 @media(prefers-reduced-motion:reduce){.bx-sticky{transition:none}}
 @media print{.bx-head,.bx-sticky,.bx-skip{display:none!important}body{padding-top:0!important}.ru{opacity:1!important;transform:none!important}}
@@ -179,6 +179,11 @@ main h1,main h2,main h3{color:var(--ink)}
 
 /* ---------- дрібні виправлення ---------- */
 .oneline{white-space:normal!important}
+/* сторінки курсів: відступи в картках із цифрами й у списку «Що включено» */
+.cp-facts > *{padding:20px 24px}
+.cp-incl{padding:26px 30px}
+@media(max-width:880px){.cp-facts-3 > :nth-child(3){grid-column:1/-1}}
+@media(max-width:720px){.cp-facts > *{padding:16px}.cp-facts .n{font-size:1.6rem}.cp-facts .l{letter-spacing:.06em}.cp-incl{padding:20px 18px}}
 .lm-form button{background:var(--bx-grad)!important;color:#0A0C12!important;border-radius:999px!important}
 body[data-bx="404"],body[data-bx="thank-you"]{padding-top:0}
 /* «Дякуємо за оплату» — власна палітра брендбука → темна */
