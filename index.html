@@ -170,6 +170,8 @@ body.nav-open .burger i{height:0;border-bottom:0;transform:rotate(45deg)}body.na
 .cv{position:relative;aspect-ratio:16/8;overflow:hidden}
 .cv img{width:100%;height:100%;object-fit:cover;filter:saturate(.85) brightness(.7);transition:transform .7s,filter .5s}
 .card:hover .cv img{transform:scale(1.05);filter:saturate(1) brightness(.8)}
+.cv video{position:absolute;left:0;top:0;width:100%;height:calc(100% - 1px);object-fit:cover;opacity:0;filter:brightness(.88);transition:opacity .55s ease;pointer-events:none}
+.card.go .cv video{opacity:1}
 .cv::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg2) 2%,transparent 60%)}
 .date{position:absolute;left:20px;top:18px;z-index:2;background:rgba(9,11,16,.65);backdrop-filter:blur(8px);border:1px solid var(--bd);border-radius:14px;padding:10px 14px;line-height:1}
 .date b{font-family:var(--head);font-weight:500;font-size:1.5rem;display:block}
@@ -286,7 +288,7 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
  .sh{margin-bottom:36px}
  .cards,.arts{grid-template-columns:1fr}
  .cards{gap:16px}
- .cv{aspect-ratio:16/7}
+ .cv{aspect-ratio:16/9}
  .cb{padding:4px 20px 22px}
  .card h3{font-size:1.14rem;margin-top:14px}
  .card p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;flex:0 1 auto}
@@ -369,31 +371,31 @@ footer{border-top:1px solid var(--bd);padding:72px 0 32px;background:radial-grad
 
 <section id="schedule"><div class="wrap">
   <h2 class="vh">Розклад курсів 2027</h2>
-  <div class="cards"><article class="card gb ru" data-start="2027-02-16" data-end="2027-02-19" data-price="20900">
+  <div class="cards"><article data-v="k-hudozhnya" class="card gb ru" data-start="2027-02-16" data-end="2027-02-19" data-price="20900">
   <div class="cv"><img src="img/home-cover-2027-hudozhnya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>16–19</b><span>лютого</span></div><span class="bpr">+60 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
     <h3>Художня реставрація зубів</h3><div class="k">4-денний клініко-практичний курс · 20&nbsp;900&nbsp;грн, інтернам −15%</div><div class="more"><span>Ще дати:</span><b data-start="2027-03-08" data-end="2027-03-11">8–11&nbsp;березня</b><b data-start="2027-05-18" data-end="2027-05-21">18–21&nbsp;травня</b><b data-start="2027-06-15" data-end="2027-06-18">15–18&nbsp;червня</b><b data-start="2027-07-13" data-end="2027-07-16">13–16&nbsp;липня</b></div><p>Практичне керівництво до створення природних реставрацій, які виглядають і працюють як живі зуби. Авторські клінічні протоколи в реальній роботі — анатомія, колір і форма з математичною точністю та художньою інтуїцією.</p><a class="btn btn-o" href="kurs-ponomarenko-hudozhnya.html">Програма<span class="vh"> курсу «Художня реставрація зубів»</span> →</a>
   </div>
-</article><article class="card gb ru d1" data-start="2027-02-18" data-end="2027-02-19" data-price="13500">
+</article><article data-v="k-perednikh" class="card gb ru d1" data-start="2027-02-18" data-end="2027-02-19" data-price="13500">
   <div class="cv"><img src="img/home-cover-2027-perednikh.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>18–19</b><span>лютого</span></div><span class="bpr">+30 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
     <h3>Художня реставрація передніх та бічних зубів</h3><div class="k">2-денний практичний курс · 13&nbsp;500&nbsp;грн</div><div class="more"><span>Ще дати:</span><b data-start="2027-03-10" data-end="2027-03-11">10–11&nbsp;березня</b><b data-start="2027-05-20" data-end="2027-05-21">20–21&nbsp;травня</b><b data-start="2027-06-17" data-end="2027-06-18">17–18&nbsp;червня</b><b data-start="2027-07-15" data-end="2027-07-16">15–16&nbsp;липня</b></div><p>Ви опануєте фундаментальні основи прямої техніки реставрації — від простого до складного. Детально розберемо клінічні протоколи системного відновлення передніх та бокових зубів: послідовність, принципи й правила адгезивної реставрації, типові помилки та ускладнення.</p><a class="btn btn-o" href="kurs-ponomarenko-perednikh.html">Програма<span class="vh"> курсу «Художня реставрація передніх та бічних зубів»</span> →</a>
   </div>
-</article><article class="card gb ru" data-start="2027-03-27" data-end="2027-03-27" data-price="7000">
+</article><article data-v="k-endo" class="card gb ru" data-start="2027-03-27" data-end="2027-03-27" data-price="7000">
   <div class="cv"><img src="img/home-cover-savosta-endo.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>27</b><span>березня</span></div><span class="bpr">+15 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-savosta.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Наталія Савоста</b><span>Полтава</span></div></div>
     <h3>Філософія успіху в ендодонтії</h3><div class="k">Практичний курс · 7&nbsp;000&nbsp;грн</div><p>Практичний хендс-он майстер-клас: 3D-анатомія, сучасні ротаційні системи, якісна обтурація. Від теорії до практики на фантомах і видалених зубах. Навчіться контролювати кожен етап ендодонтичного лікування.</p><a class="btn btn-o" href="kurs-savosta-endodontiya.html">Програма<span class="vh"> курсу «Філософія успіху в ендодонтії»</span> →</a>
   </div>
-</article><article class="card gb ru d1" data-start="2027-04-03" data-end="2027-04-03" data-price="7500">
+</article><article data-v="k-armuvannya" class="card gb ru d1" data-start="2027-04-03" data-end="2027-04-03" data-price="7500">
   <div class="cv"><img src="img/home-cover-2027-armuvannya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>3</b><span>квітня</span></div><span class="bpr">+15 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
     <h3>Скловолоконне армування композитних реставрацій</h3><div class="k">Практичний курс · 7&nbsp;500&nbsp;грн</div><p>Це практичний курс, який навчить вас працювати зі скловолокном — матеріалом, що відкрив нову еру в адгезивній стоматології. Ви дізнаєтесь, як відновлювати зуби після ендо, створювати естетичні армувальні конструкції та відновлювати зруйновані зуби на корені.</p><a class="btn btn-o" href="kurs-armuvannya.html">Програма<span class="vh"> курсу «Скловолоконне армування композитних реставрацій»</span> →</a>
   </div>
-</article><article class="card gb ru" data-start="2027-04-13" data-end="2027-04-16" data-price="22900">
+</article><article data-v="k-styrannya" class="card gb ru" data-start="2027-04-13" data-end="2027-04-16" data-price="22900">
   <div class="cv"><img src="img/home-cover-2027-styrannya.webp" alt="" loading="lazy" decoding="async"><div class="date"><b>13–16</b><span>квітня</span></div><span class="bpr">+60 балів БПР</span></div>
   <div class="cb">
     <div class="who"><img src="img/ava-ponomarenko.webp" alt="" width="44" height="44" loading="lazy" decoding="async"><div><b>Ольга Пономаренко</b><span>Полтава</span></div></div>
@@ -420,6 +422,27 @@ if(m){if(!P.length)m.remove();else if(P.length<2)m.firstChild.textContent='Ще 
 L.push(c)});
 L.sort(function(a,b){return a.dataset.start<b.dataset.start?-1:a.dataset.start>b.dataset.start?1:0}).forEach(function(c,i){c.classList.toggle('d1',i%2>0);box.appendChild(c)});
 var e=document.getElementById('pmin');if(L.length)e.textContent='від '+String(Math.min.apply(null,L.map(function(c){return +c.dataset.price}))).replace(/\B(?=(\d{3})+$)/g,'\u00a0')+'\u00a0грн';else{e.remove();document.querySelector('.sch-none').hidden=false}
+})()</script>
+<script>/* картки курсів: замість фото тихий ролик, рухається лише одна картка. Телефон: та, що ближче до середини екрана; комп'ютер: та, на яку навели мишу. Два кола, далі знову фото. Якщо людина просить менше руху, заощаджує трафік чи заряд, лишаються фото */
+(function(){var W=window.matchMedia,nc=navigator.connection;
+if(W('(prefers-reduced-motion:reduce)').matches||nc&&nc.saveData)return;
+var A=[].slice.call(document.querySelectorAll('#schedule .card[data-v]')),cur=null,want=null,tm=0,off=false,mouse=W('(hover:hover) and (pointer:fine)').matches;
+A.forEach(function(k){k._n=0;k._c=k.querySelector('.cv')});
+function vid(k){if(k._v)return k._v;var v=k._v=document.createElement('video'),last=0;
+v.muted=v.loop=v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;v.disablePictureInPicture=true;v.src='video/'+k.dataset.v+'.mp4';
+v.addEventListener('playing',function(){if(cur===k)k.classList.add('go')});
+v.addEventListener('timeupdate',function(){if(v.currentTime<last-1&&++k._n>1&&cur===k){halt();mouse||pick()}last=v.currentTime});
+k._c.insertBefore(v,k._c.children[1]);return v}
+function halt(){if(!cur)return;var k=cur;cur=null;k.classList.remove('go');k._v&&k._v.pause()}
+function run(k){halt();if(!k||off)return;cur=k;var v=vid(k),p=v.play();p&&p.catch(function(e){if(e&&e.name==='NotAllowedError'){off=true;halt()}})}
+function ask(k,ms){if(k===want)return;want=k;clearTimeout(tm);if(!k){halt();return}tm=setTimeout(function(){run(k)},ms)}
+function pick(){var h=innerHeight,mid=h*.46,R=[];A.forEach(function(k){var r=k._c.getBoundingClientRect(),see=Math.min(r.bottom,h)-Math.max(r.top,70);
+if(see<r.height*.66){k._n=0;return}R.push({k:k,y:r.top,d:Math.abs((r.top+r.bottom)/2-mid)-(k===cur?60:0)})});
+R.sort(function(a,b){return a.d-b.d});var f=R[0]&&R.filter(function(x){return Math.abs(x.y-R[0].y)<40&&x.k._n<2})[0];ask(f?f.k:null,160)}
+if(mouse)A.forEach(function(k){k.addEventListener('pointerenter',function(){k._n=0;ask(k,90)});k.addEventListener('pointerleave',function(){ask(null)});
+k.addEventListener('focusin',function(){k._n=0;ask(k,90)});k.addEventListener('focusout',function(){ask(null)})});
+else{var t=false,go=function(){if(!t){t=true;requestAnimationFrame(function(){t=false;pick()})}};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);pick()}
+document.addEventListener('visibilitychange',function(){if(!document.hidden&&cur&&cur._v.paused)cur._v.play().catch(function(){})})
 })()</script>
 
 <section id="online" style="padding-top:20px"><div class="wrap">
