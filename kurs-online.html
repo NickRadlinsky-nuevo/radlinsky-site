@@ -34,10 +34,10 @@ fbq('track', 'ViewContent', {content_name: 'kurs-online', content_type: 'product
 <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <title>Онлайн-курс «Художня реставрація зубів» Сергія Радлінського — 60 годин, 30 балів БПР</title>
-  <meta name="description" content="Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. З 1 січня 2027 року — 5 999 грн замість 8 000 (−25%).">
+  <meta name="description" content="Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. 5 999 грн замість 8 000 (−25%).">
   <link rel="canonical" href="https://radlinsky.com.ua/kurs-online">
   <meta property="og:type" content="website"><meta property="og:site_name" content="НЦ «Аполлонія»"><meta property="og:locale" content="uk_UA">
-  <meta property="og:title" content="Онлайн-курс «Художня реставрація зубів» Сергія Радлінського — 60 годин, 30 балів БПР"><meta property="og:description" content="Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. З 1 січня 2027 року — 5 999 грн замість 8 000 (−25%).">
+  <meta property="og:title" content="Онлайн-курс «Художня реставрація зубів» Сергія Радлінського — 60 годин, 30 балів БПР"><meta property="og:description" content="Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. 5 999 грн замість 8 000 (−25%).">
   <meta property="og:url" content="https://radlinsky.com.ua/kurs-online"><meta property="og:image" content="https://radlinsky.com.ua/images/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600&family=Onest:wght@400;500;600&display=swap">
@@ -184,9 +184,49 @@ section{padding:72px 0}
 @media(max-width:1000px){.hero-g,.inside-g,.author-g,.bpr-g,.offer-g{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.facts-g{grid-template-columns:1fr 1fr}.prog-cols{grid-template-columns:1fr;gap:28px}.hero-img{max-width:460px}}
 @media(max-width:1180px){.pay-fail{margin-left:18px;margin-right:18px}}
 @media(max-width:720px){body{padding-top:84px;padding-bottom:78px}.wrap{padding:0 18px}section{padding:52px 0}.g2,.g3,.g4{grid-template-columns:1fr}.sticky{display:block}.price{padding:20px}.timer b{font-size:1.25rem}.hero{padding-top:12px}}
+/* відкритий урок */
+.ur h2{text-wrap:balance}
+.ur-g{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:28px;align-items:start}
+.ur-v{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:#05070B;box-shadow:0 0 0 1px var(--line-light)}
+.ur-v video{display:block;width:100%;height:100%;object-fit:contain;background:#05070B;outline:0}
+.ur-p{position:absolute;inset:0;display:flex;align-items:flex-end;padding:20px;border:0;cursor:pointer;background:linear-gradient(0deg,rgba(9,11,16,.62),rgba(9,11,16,0) 45%);color:#fff;text-align:left}
+.ur-p span{display:inline-flex;align-items:center;gap:13px;height:54px;padding:0 24px 0 8px;border-radius:999px;background:rgba(9,11,16,.8);font:600 1rem/1 var(--sans);transition:background .3s}
+.ur-p em{font-style:normal;background:none;color:#fff;-webkit-text-fill-color:#fff}.ur-p .m{display:none}
+.ur-p:hover span{background:rgba(9,11,16,.96)}
+.ur-p i{width:38px;height:38px;border-radius:50%;background:var(--grad);display:grid;place-items:center}
+.ur-p i::before,.chip.play::before{content:"";border:solid transparent;border-width:7px 0 7px 12px;border-left-color:#0A0C12;margin-left:3px}
+.ur-k{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:20px;text-align:center;background:rgba(5,7,11,.93)}
+.ur-k b{text-wrap:balance;font-family:var(--display);font-weight:400;font-size:clamp(1.1rem,2vw,1.55rem);line-height:1.3;max-width:520px}
+.ur-k div{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+[hidden]{display:none!important}
+.ur-l{list-style:none;margin:0;padding:0}
+.ur-l button{width:100%;display:grid;grid-template-columns:30px 1fr auto;gap:12px;align-items:center;padding:17px 14px 17px 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink);font:500 1rem/1.4 var(--sans);text-align:left;cursor:pointer;transition:background .25s}
+.ur-l button:hover{background:rgba(255,255,255,.03)}
+.ur-l b{font:400 .95rem/1 var(--display);color:var(--brass)}
+.ur-l i{font-style:normal;color:var(--ink-faint);font-size:.88rem;font-variant-numeric:tabular-nums}
+.ur-l button[aria-current=true]{background:rgba(243,182,106,.09);border-radius:14px;border-color:transparent}
+.ur-n{margin-top:18px;color:var(--ink-soft);font-size:.95rem;padding-left:10px}
+.chip.play{display:inline-flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);border-color:rgba(140,200,255,.4);background:rgba(140,200,255,.1);padding-left:11px}
+.chip.play::before{border-width:5px 0 5px 9px;border-left-color:var(--blue);margin:0}
+.chip.play:hover{background:rgba(140,200,255,.2)}
+.vd-2{padding-top:0}
+/* відгуки: відео поруч із двома листами */
+.rv-g{display:grid;grid-template-columns:minmax(0,.62fr) minmax(0,1fr);gap:22px;align-items:stretch}
+.rv-v{position:relative;border-radius:var(--r);overflow:hidden;background:#0E121A;box-shadow:0 0 0 1px var(--line);aspect-ratio:4/5}
+.rv-v img,.rv-v video{display:block;width:100%;height:100%;object-fit:cover}
+.rv-v .ur-p{padding:16px}.rv-v .ur-p span{height:48px;padding:0 20px 0 7px;font-size:.94rem}.rv-v .ur-p i{width:34px;height:34px}
+.rv-c{margin-top:14px;color:var(--ink-soft);font-size:.94rem}
+.rv-c b{color:var(--ink);font-weight:600;display:block}
+.rv-t{display:grid;gap:18px;align-content:space-between}
+/* якщо порахувати */
+.cmp{margin-top:44px}.cmp h3{margin-bottom:18px}
+.cmp .fact b{font-size:clamp(1.7rem,2.6vw,2.2rem)}.cmp .fact b small{font-size:.5em;margin-left:5px}
+@media(max-width:1000px){.ur-g{grid-template-columns:1fr;gap:14px}.rv-g{grid-template-columns:1fr}.rv-v{max-width:420px}}
+@media(max-width:720px){.ur-v .ur-p em{display:none}.ur-v .ur-p .m{display:inline}.ur-v{margin:0 -18px;border-radius:0}.ur-k{gap:16px;padding:12px}.ur-k div{flex-wrap:nowrap}.ur-k .btn{width:auto;height:44px;padding:0 17px!important;font-size:.9rem!important;white-space:nowrap}.ur-l button{padding:14px 6px 14px 4px;font-size:.96rem}.ur-p{padding:14px}.ur-n{padding-left:4px}.rv-v{max-width:none}}
+@media(prefers-reduced-motion:reduce){.ur-p span,.ur-l button{transition:none}}
 </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Художня реставрація зубів — онлайн-курс Сергія Радлінського", "description": "Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. З 1 січня 2027 року — 5 999 грн замість 8 000 (−25%).", "url": "https://radlinsky.com.ua/kurs-online", "inLanguage": "uk", "provider": {"@type": "EducationalOrganization", "name": "Навчальний центр «Аполлонія»", "sameAs": "https://radlinsky.com.ua"}, "instructor": {"@type": "Person", "name": "Сергій Радлінський"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT60H"}, "offers": {"@type": "Offer", "price": "5999", "priceCurrency": "UAH", "availability": "https://schema.org/InStock", "validFrom": "2027-01-01T00:00:00+02:00", "url": "https://radlinsky.com.ua/kurs-online"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Я вже бачив цей курс раніше. Що в ньому нового?", "acceptedAnswer": {"@type": "Answer", "text": "У програмі 2026 року чотири нові лекції Сергія Радлінського — близько 25 годин матеріалу, майже половина курсу: відновлення коронки переднього зуба і верхнього першого моляра на корені, художня реставрація верхніх і нижніх зубів від ікла до ікла. Попередні матеріали не замінено, а доповнено."}}, {"@type": "Question", "name": "Онлайн не навчить рукам. Навіщо тоді відеокурс?", "acceptedAnswer": {"@type": "Answer", "text": "Руки тренуються в кабінеті, і жоден курс цього не замінить. Курс дає те, чого рукам бракує: алгоритм і послідовність. Майстер-класи на фантомі й на пацієнті зняті повністю, видно кожен шар і кожен інструмент. Переглянули фрагмент зранку — повторили на прийомі."}}, {"@type": "Question", "name": "60 годин — коли це дивитися?", "acceptedAnswer": {"@type": "Answer", "text": "Доступ діє до 31 грудня 2027 року. Лекції тривають 1–2 години, майстер-класи 1–2,5 години. Один майстер-клас на тиждень — і за пів року курс пройдено. Починати можна з того, що потрібно завтра."}}, {"@type": "Question", "name": "Чи зарахують бали БПР?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Після курсу ви отримуєте сертифікат і 30 балів безперервного професійного розвитку."}}, {"@type": "Question", "name": "Чим це відрізняється від безкоштовних відео на YouTube?", "acceptedAnswer": {"@type": "Answer", "text": "Фрагменти є, системи немає. Тут — послідовна програма від біомеханіки й препарування до полірування, з повними демонстраціями без вирізаних етапів, від автора методики. І з 30 балами БПР, яких YouTube не дає."}}, {"@type": "Question", "name": "Як я отримаю доступ і з яких пристроїв можна дивитися?", "acceptedAnswer": {"@type": "Answer", "text": "Доступ відкривається одразу після оплати в особистому кабінеті на сайті. Дивитися можна з комп’ютера, планшета чи телефона, у будь-який час до 31 грудня 2027 року."}}, {"@type": "Question", "name": "Чим онлайн-курс відрізняється від очного в Полтаві?", "acceptedAnswer": {"@type": "Answer", "text": "Очний курс — це робота руками під наглядом, обмежена група й поїздка. Онлайн — уся теорія й демонстрації у вашому темпі, з 30 балами БПР. Найкраща послідовність: спочатку онлайн, потім очний — тоді день у клініці йде на руки, а не на теорію."}}, {"@type": "Question", "name": "Що з поверненням коштів?", "acceptedAnswer": {"@type": "Answer", "text": "Умови повернення описані в політиці на сайті. До оплати ви бачите повну програму з тривалістю кожної лекції, тож купуєте не навмання."}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Course", "name": "Художня реставрація зубів — онлайн-курс Сергія Радлінського", "description": "Оновлений онлайн-курс Сергія Радлінського: 26 лекцій і майстер-класів, 60 годин відео, 25 годин нових лекцій 2026 року, 30 балів БПР, доступ до 31 грудня 2027. 5 999 грн замість 8 000 (−25%).", "url": "https://radlinsky.com.ua/kurs-online", "inLanguage": "uk", "provider": {"@type": "EducationalOrganization", "name": "Навчальний центр «Аполлонія»", "sameAs": "https://radlinsky.com.ua"}, "instructor": {"@type": "Person", "name": "Сергій Радлінський"}, "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": "PT60H"}, "offers": {"@type": "Offer", "price": "5999", "priceCurrency": "UAH", "availability": "https://schema.org/InStock", "validFrom": "2027-01-01T00:00:00+02:00", "url": "https://radlinsky.com.ua/kurs-online"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Я вже бачив цей курс раніше. Що в ньому нового?", "acceptedAnswer": {"@type": "Answer", "text": "У програмі 2026 року чотири нові лекції Сергія Радлінського — близько 25 годин матеріалу, майже половина курсу: відновлення коронки переднього зуба і верхнього першого моляра на корені, художня реставрація верхніх і нижніх зубів від ікла до ікла. Попередні матеріали не замінено, а доповнено."}}, {"@type": "Question", "name": "Онлайн не навчить рукам. Навіщо тоді відеокурс?", "acceptedAnswer": {"@type": "Answer", "text": "Руки тренуються в кабінеті, і жоден курс цього не замінить. Курс дає те, чого рукам бракує: алгоритм і послідовність. Майстер-класи на фантомі й на пацієнті зняті повністю, видно кожен шар і кожен інструмент. Переглянули фрагмент зранку — повторили на прийомі."}}, {"@type": "Question", "name": "60 годин — коли це дивитися?", "acceptedAnswer": {"@type": "Answer", "text": "Доступ діє до 31 грудня 2027 року. Лекції тривають 1–2 години, майстер-класи 1–2,5 години. Один майстер-клас на тиждень — і за пів року курс пройдено. Починати можна з того, що потрібно завтра."}}, {"@type": "Question", "name": "Чи зарахують бали БПР?", "acceptedAnswer": {"@type": "Answer", "text": "Так. Після курсу ви отримуєте сертифікат і 30 балів безперервного професійного розвитку."}}, {"@type": "Question", "name": "Чим це відрізняється від безкоштовних відео на YouTube?", "acceptedAnswer": {"@type": "Answer", "text": "Фрагменти є, системи немає. Тут — послідовна програма від біомеханіки й препарування до полірування, з повними демонстраціями без вирізаних етапів, від автора методики. І з 30 балами БПР, яких YouTube не дає."}}, {"@type": "Question", "name": "Як я отримаю доступ і з яких пристроїв можна дивитися?", "acceptedAnswer": {"@type": "Answer", "text": "Доступ відкривається одразу після оплати в особистому кабінеті на сайті. Дивитися можна з комп’ютера, планшета чи телефона, у будь-який час до 31 грудня 2027 року."}}, {"@type": "Question", "name": "Чим онлайн-курс відрізняється від очного в Полтаві?", "acceptedAnswer": {"@type": "Answer", "text": "Очний курс — це робота руками під наглядом, обмежена група й поїздка. Онлайн — уся теорія й демонстрації у вашому темпі, з 30 балами БПР. Найкраща послідовність: спочатку онлайн, потім очний — тоді день у клініці йде на руки, а не на теорію."}}, {"@type": "Question", "name": "Що з поверненням коштів?", "acceptedAnswer": {"@type": "Answer", "text": "Умови повернення описані в політиці на сайті. До оплати ви бачите повну програму з тривалістю кожної лекції і можете подивитися відкритий урок, тож купуєте не навмання."}}]}</script>
 <link rel="stylesheet" href="assets/video.css">
 </head>
 <body data-bx="kurs-online">
@@ -213,7 +253,7 @@ section{padding:72px 0}
       <h1>30 балів БПР і 60 годин <span class="grad">системи Радлінського</span></h1>
       <p class="lede">Онлайн-курс «Художня реставрація зубів»: 26 лекцій і майстер-класів, доступ до кінця 2027 року.</p>
     </div>
-    <div class="hero-chips"><span class="chip">26 лекцій і майстер-класів</span><span class="chip">25 годин нових лекцій 2026 року</span><span class="chip">30 балів БПР</span><span class="chip">Сергій Радлінський</span></div>
+    <div class="hero-chips"><a class="chip play" href="#urok">Відкритий урок, 16 хвилин</a><span class="chip">26 лекцій і майстер-класів</span><span class="chip">25 годин нових лекцій 2026 року</span><span class="chip">30 балів БПР</span><span class="chip">Сергій Радлінський</span></div>
     <div class="price ">
   <div class="p-row">
     <div class="p-new" data-price></div>
@@ -239,10 +279,22 @@ section{padding:72px 0}
   <div class="card fact"><b>2027</b><span>доступ до 31 грудня 2027 року з будь-якого пристрою</span></div>
 </div></div></section>
 
+<section class="ur" id="urok"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Відкритий урок</span><h2 style="margin-top:14px">Центральний різець: від&nbsp;половини коронки до&nbsp;<span class="grad">готового&nbsp;зуба</span></h2>
+  <p>Це уривок майстер-класу про контактні пункти передніх зубів, який входить до курсу. Сергій Радлінський відновлює на фантомі верхній центральний різець, від якого лишилася половина коронки, і пояснює кожен крок: що виміряти до роботи, як препарувати емаль і навіщо потрібен кожен шар. Дивитися можна одразу, без реєстрації.</p></div>
+  <div class="ur-g">
+    <div class="ur-v"><video id="ur-video" playsinline preload="none" poster="video/urok.webp"></video>
+      <button class="ur-p" type="button" aria-label="Дивитися урок, 16 хвилин"><span><i></i><em>Дивитися урок</em><em class="m">16 хвилин</em></span></button>
+      <div class="ur-k" hidden><b>Далі в курсі: весь цей майстер‑клас і ще 25 лекцій та майстер‑класів</b><div><a class="btn btn-solid" href="#price">Перейти до ціни</a><button class="btn btn-ghost" type="button">Дивитися ще раз</button></div></div></div>
+    <div><ol class="ur-l"><li><button type="button" data-u="video/urok-1.mp4"><b>1</b><span>Ширина й довжина коронки</span><i>2:04</i></button></li><li><button type="button" data-u="video/urok-2.mp4"><b>2</b><span>Препарування емалі</span><i>2:53</i></button></li><li><button type="button" data-u="video/urok-3.mp4"><b>3</b><span>Світлий центр</span><i>1:39</i></button></li><li><button type="button" data-u="video/urok-4.mp4"><b>4</b><span>Дентин і піднебінна емаль</span><i>2:32</i></button></li><li><button type="button" data-u="video/urok-5.mp4"><b>5</b><span>Мамелони</span><i>3:23</i></button></li><li><button type="button" data-u="video/urok-6.mp4"><b>6</b><span>Емаль і прозорий край</span><i>2:53</i></button></li><li><button type="button" data-u="video/urok-7.mp4"><b>7</b><span>Перевірка дзеркалом і готовий зуб</span><i>0:58</i></button></li></ol>
+      <p class="ur-n">У курсі цей майстер-клас є повністю: далі лектор будує контактні пункти, наносить рельєф і полірує зуб.</p></div>
+  </div>
+</div></section>
+
 <!-- video:start -->
-  <section class="vd" id="video" data-go="#price|Купити курс">
+  <section class="vd vd-2" id="video" data-go="#price|Купити курс">
     <div class="wrap">
-      <div class="sec-head"><span class="eyebrow">Дві хвилини</span><h2 style="margin-top:14px">З лекцій Сергія Радлінського</h2></div>
+      <div class="sec-head"><h3 style="font-size:1.35rem">Ще дві короткі історії з лекцій</h3></div>
       <div class="vd-g">
         <a class="vd-c" href="video/online-1.mp4" data-v="video/online-1-v.mp4" data-n="Наша робота — як праця Сізіфа">
           <span class="vd-p"><picture><source media="(max-width:760px)" srcset="video/online-1-v.webp" width="500" height="889"><img src="video/online-1.webp" alt="" width="1120" height="630" loading="lazy" decoding="async"></picture><span class="vd-b"><i></i>1:06</span></span>
@@ -258,6 +310,17 @@ section{padding:72px 0}
     </div>
   </section>
 <!-- video:end -->
+
+<section class="rev" id="reviews"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Відгуки</span><h2 style="margin-top:14px">Що кажуть лікарі після <span class="grad">курсів «Аполлонії»</span></h2></div>
+  <div class="rv-g">
+    <div><div class="rv-v"><img src="video/vidguk-1.webp" alt="Відеовідгук із практичного курсу в Полтаві" width="720" height="900" loading="lazy"><button class="ur-p" type="button" aria-label="Дивитися відгук, 11 секунд" data-vg="video/vidguk-1.mp4"><span><i></i>0:11</span></button></div>
+      <p class="rv-c"><b>Відгук із практичного курсу в Полтаві</b>Березень 2024 року</p></div>
+    <div class="rv-t"><div class="card quote"><p>«Я не перший рік у стоматології і з кожним роком покращую свої навички моделювання. Проходжу онлайн і офлайн курси. Все йшло добре, але були нюанси: чогось не вистачало, щоб контакт був випуклий, гладенький і щоб я була задоволена своєю роботою. І ось нарешті цей вебінар Сергія Радлінського — просто благословіння для моїх робіт. Тепер флос у міжзубному просторі каже мені «дякую», а не рветься при одному погляді на мене. Безмежно вдячна, щаслива і до зустрічі на живих курсах!»</p><b>Лікар-стоматолог, учасниця онлайн-вебінару Сергія Радлінського</b></div>
+      <div class="card quote"><p>«Щиро дякуємо вам за курси та всій команді за організацію та високопрофесійне проведення курсів з художньої та прямої реставрації зубів і онлайн-курсів. Отримані знання, практичні навички та сучасні підходи до реставрації є надзвичайно цінними та корисними для щоденної роботи. Завдяки вашій роботі та професіоналізму навчання відбулося на високому рівні!»</p><b>Лікар-стоматолог, учасник очних і онлайн-курсів «Аполлонії»</b></div>
+      <p class="rv-c">Це слова з особистих повідомлень учасників, ми наводимо їх дослівно. За весь час на онлайн-курсах «Аполлонії» навчалися понад 3 000 лікарів.</p></div>
+  </div>
+</div></section>
 
 <section id="for"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Для кого</span><h2 style="margin-top:14px">Курс для лікаря, який робить прямі реставрації й хоче <span class="grad">передбачуваний результат</span></h2></div>
@@ -343,16 +406,6 @@ section{padding:72px 0}
   </div>
 </div></div></section>
 
-<section class="rev" id="reviews"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow">Результати учнів</span><h2 style="margin-top:14px">Що кажуть лікарі після <span class="grad">курсів «Аполлонії»</span></h2>
-  <p>Відгуки з особистих повідомлень учасників, наведені дослівно.</p></div>
-  <div class="g3">
-    <div class="card quote"><p>«Я не перший рік у стоматології і з кожним роком покращую свої навички моделювання. Проходжу онлайн і офлайн курси. Все йшло добре, але були нюанси: чогось не вистачало, щоб контакт був випуклий, гладенький і щоб я була задоволена своєю роботою. І ось нарешті цей вебінар Сергія Радлінського — просто благословіння для моїх робіт. Тепер флос у міжзубному просторі каже мені «дякую», а не рветься при одному погляді на мене. Безмежно вдячна, щаслива і до зустрічі на живих курсах!»</p><b>Лікар-стоматолог, учасниця онлайн-вебінару Сергія Радлінського</b></div>
-    <div class="card quote"><p>«Щиро дякуємо вам за курси та всій команді за організацію та високопрофесійне проведення курсів з художньої та прямої реставрації зубів і онлайн-курсів. Отримані знання, практичні навички та сучасні підходи до реставрації є надзвичайно цінними та корисними для щоденної роботи. Завдяки вашій роботі та професіоналізму навчання відбулося на високому рівні!»</p><b>Лікар-стоматолог, учасник очних і онлайн-курсів «Аполлонії»</b></div>
-    <div class="card stat"><div class="big"><span class="grad">3 000+</span></div><p>лікарів навчалися на онлайн-курсах «Аполлонії» за весь час.</p><p style="margin-top:10px">Понад 30 років клінічної практики автора, журнал «ДентАрт», підручник і понад 60 статей з реставраційної стоматології.</p></div>
-  </div>
-</div></section>
-
 <section class="bpr" id="bpr"><div class="wrap"><div class="bpr-g">
   <div><div class="big"><span class="grad">30</span></div><h2>балів БПР і сертифікат</h2></div>
   <div><ul class="list">
@@ -386,11 +439,16 @@ section{padding:72px 0}
   <a class="btn btn-solid buy" data-buy href="https://secure.wayforpay.com/payment/s848e592d18c7" target="_blank" rel="noopener noreferrer">Купити курс</a>
   <div class="micro">Оплата карткою через WayForPay · доступ одразу після оплати · до 31 грудня 2027 року</div>
 </div>
-</div></div></section>
+</div>
+  <div class="cmp"><h3>Якщо порахувати</h3><div class="g2">
+    <div class="card fact"><b>100<small>грн</small></b><span>коштує година навчання: 5 999 грн за 60 годин відео</span></div>
+    <div class="card fact"><b>231<small>грн</small></b><span>коштує одна лекція чи майстер-клас, усього їх у курсі 26</span></div>
+  </div></div>
+</div></section>
 
 <section class="faq" id="faq"><div class="wrap">
   <div class="sec-head"><span class="eyebrow">Запитання</span><h2 style="margin-top:14px">Що запитують <span class="grad">найчастіше</span></h2></div>
-  <div class="acc" data-mode-hide="full"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чому курс коштує 3 890 грн, якщо повна ціна 8 000?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Це разова акція до запуску оновленої програми у форматі «Чорної п’ятниці» з чіткими датами: 10 листопада — 6 грудня. Зміст курсу той самий, що й за повною ціною. З 7 грудня ціна зміниться.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Я вже бачив цей курс раніше. Що в ньому нового?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>У програмі 2026 року чотири нові лекції Сергія Радлінського — близько 25 годин матеріалу, майже половина курсу: відновлення коронки переднього зуба і верхнього першого моляра на корені, художня реставрація верхніх і нижніх зубів від ікла до ікла. Попередні матеріали не замінено, а доповнено.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Онлайн не навчить рукам. Навіщо тоді відеокурс?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Руки тренуються в кабінеті, і жоден курс цього не замінить. Курс дає те, чого рукам бракує: алгоритм і послідовність. Майстер-класи на фантомі й на пацієнті зняті повністю, видно кожен шар і кожен інструмент. Переглянули фрагмент зранку — повторили на прийомі.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">60 годин — коли це дивитися?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Доступ діє до 31 грудня 2027 року. Лекції тривають 1–2 години, майстер-класи 1–2,5 години. Один майстер-клас на тиждень — і за пів року курс пройдено. Починати можна з того, що потрібно завтра.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чи зарахують бали БПР?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Так. Після курсу ви отримуєте сертифікат і 30 балів безперервного професійного розвитку.<span data-y26 style="display:none"> Якщо оплата до 31 грудня 2026 року — сертифікат за 2026 рік.</span></p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чим це відрізняється від безкоштовних відео на YouTube?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Фрагменти є, системи немає. Тут — послідовна програма від біомеханіки й препарування до полірування, з повними демонстраціями без вирізаних етапів, від автора методики. І з 30 балами БПР, яких YouTube не дає.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Як я отримаю доступ і з яких пристроїв можна дивитися?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Доступ відкривається одразу після оплати в особистому кабінеті на сайті. Дивитися можна з комп’ютера, планшета чи телефона, у будь-який час до 31 грудня 2027 року.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чим онлайн-курс відрізняється від очного в Полтаві?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Очний курс — це робота руками під наглядом, обмежена група й поїздка. Онлайн — уся теорія й демонстрації у вашому темпі, з 30 балами БПР. Найкраща послідовність: спочатку онлайн, потім очний — тоді день у клініці йде на руки, а не на теорію.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Що з поверненням коштів?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Умови повернення описані в політиці на сайті. До оплати ви бачите повну програму з тривалістю кожної лекції, тож купуєте не навмання.</p></div></div></div>
+  <div class="acc" data-mode-hide="full"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чому курс коштує 3 890 грн, якщо повна ціна 8 000?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Це разова акція до запуску оновленої програми у форматі «Чорної п’ятниці» з чіткими датами: 10 листопада — 6 грудня. Зміст курсу той самий, що й за повною ціною. З 7 грудня ціна зміниться.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Я вже бачив цей курс раніше. Що в ньому нового?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>У програмі 2026 року чотири нові лекції Сергія Радлінського — близько 25 годин матеріалу, майже половина курсу: відновлення коронки переднього зуба і верхнього першого моляра на корені, художня реставрація верхніх і нижніх зубів від ікла до ікла. Попередні матеріали не замінено, а доповнено.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Онлайн не навчить рукам. Навіщо тоді відеокурс?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Руки тренуються в кабінеті, і жоден курс цього не замінить. Курс дає те, чого рукам бракує: алгоритм і послідовність. Майстер-класи на фантомі й на пацієнті зняті повністю, видно кожен шар і кожен інструмент. Переглянули фрагмент зранку — повторили на прийомі.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">60 годин — коли це дивитися?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Доступ діє до 31 грудня 2027 року. Лекції тривають 1–2 години, майстер-класи 1–2,5 години. Один майстер-клас на тиждень — і за пів року курс пройдено. Починати можна з того, що потрібно завтра.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чи зарахують бали БПР?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Так. Після курсу ви отримуєте сертифікат і 30 балів безперервного професійного розвитку.<span data-y26 style="display:none"> Якщо оплата до 31 грудня 2026 року — сертифікат за 2026 рік.</span></p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чим це відрізняється від безкоштовних відео на YouTube?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Фрагменти є, системи немає. Тут — послідовна програма від біомеханіки й препарування до полірування, з повними демонстраціями без вирізаних етапів, від автора методики. І з 30 балами БПР, яких YouTube не дає.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Як я отримаю доступ і з яких пристроїв можна дивитися?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Доступ відкривається одразу після оплати в особистому кабінеті на сайті. Дивитися можна з комп’ютера, планшета чи телефона, у будь-який час до 31 грудня 2027 року.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Чим онлайн-курс відрізняється від очного в Полтаві?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Очний курс — це робота руками під наглядом, обмежена група й поїздка. Онлайн — уся теорія й демонстрації у вашому темпі, з 30 балами БПР. Найкраща послідовність: спочатку онлайн, потім очний — тоді день у клініці йде на руки, а не на теорію.</p></div></div></div><div class="acc"><button class="acc-h" type="button" aria-expanded="false"><span class="acc-tx"><span class="acc-t">Що з поверненням коштів?</span></span><span class="acc-ic" aria-hidden="true"></span></button><div class="acc-b"><div class="acc-bi"><p>Умови повернення описані в політиці на сайті. До оплати ви бачите повну програму з тривалістю кожної лекції і можете подивитися відкритий урок, тож купуєте не навмання.</p></div></div></div>
 </div></section>
 
 <section class="final"><div class="wrap">
@@ -507,6 +565,23 @@ if(c&&en&&'IntersectionObserver' in window){
 var n=document.createElement('p');n.className='pay-fail';n.setAttribute('role','alert');
 n.innerHTML='Оплата не пройшла. Спробуйте ще раз або зателефонуйте нам: <a href="tel:+380661918300">+38 (066) 191-83-00</a>';
 document.querySelector('main').prepend(n)})();
+</script>
+<script>
+/* відкритий урок: частини йдуть одна за одною, до натискання нічого не завантажується */
+(function(){
+  var d=document,v=d.getElementById('ur-video'),p=d.querySelector('.ur-v .ur-p'),k=d.querySelector('.ur-k'),L=[].slice.call(d.querySelectorAll('.ur-l button')),n=-1,seen={};
+  function stat(e,o){try{gtag('event',e,o||{})}catch(_){}}
+  function go(i){n=i;v.controls=true;p.hidden=true;k.hidden=true;L.forEach(function(b,j){j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current')});
+    v.src=L[i].getAttribute('data-u');var q=v.play();if(q&&q.catch)q.catch(function(){});
+    if(!seen[i]){seen[i]=1;stat(i?'urok_chastyna':'urok_start',{chastyna:i+1})}}
+  p.onclick=function(){go(0);v.focus({preventScroll:true})};
+  L.forEach(function(b,i){b.onclick=function(){go(i);if(v.getBoundingClientRect().top<70)v.scrollIntoView({block:'center'})}});
+  v.addEventListener('ended',function(){if(n<L.length-1)go(n+1);else{if(d.fullscreenElement)d.exitFullscreen();v.controls=false;k.hidden=false;if(!seen.k){seen.k=1;stat('urok_kinets')}}});
+  k.querySelector('button').onclick=function(){go(0)};
+  k.querySelector('a').addEventListener('click',function(){stat('urok_do_tsiny')});
+  [].forEach.call(d.querySelectorAll('[data-vg]'),function(b){b.onclick=function(){var q=d.createElement('video');q.controls=true;q.playsInline=true;q.src=b.getAttribute('data-vg');q.poster=b.previousElementSibling.currentSrc||'';
+    v.pause();b.parentNode.replaceChild(q,b.previousElementSibling);b.remove();q.play();q.focus({preventScroll:true});stat('vidguk_start')}});
+})();
 </script>
 <script src="assets/video.js" defer></script>
 </body>
