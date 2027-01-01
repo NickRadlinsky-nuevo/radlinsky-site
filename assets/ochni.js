@@ -59,6 +59,24 @@
     }) });
   });
 
+  /* ---------- наочний блок: кроки міняють малюнок. На комп'ютері кроки йдуть самі до першого натискання, на телефоні їх веде прокручування ---------- */
+  all('.oc-st').forEach(function(s){
+    var it=all('.oc-sk li',s), k=0, hand=false, timer=null, vuzko=matchMedia('(max-width:1020px)'), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+    var set=function(n){ if(n===k) return; k=n; s.setAttribute('data-k',n); it.forEach(function(x,i){ x.classList.toggle('on',i===n-1); $('button',x).setAttribute('aria-pressed',i===n-1?'true':'false') }) };
+    var stop=function(){ clearInterval(timer); timer=null };
+    set(1);
+    it.forEach(function(x,i){ $('button',x).addEventListener('click',function(){ hand=true; stop(); set(i+1) }) });
+    if(!('IntersectionObserver' in window)) return;
+    var vis=false, tick=false;
+    var scroll=function(){ if(tick||!vis||!vuzko.matches) return; tick=true; requestAnimationFrame(function(){ tick=false;
+      var f=$('.oc-sf',s).getBoundingClientRect(), y=f.bottom+(innerHeight-f.bottom)*.34, b=0, m=1e9;
+      it.forEach(function(x,i){ var r=x.getBoundingClientRect(), e=Math.max(r.top-y,y-r.bottom,0); if(e<m){m=e;b=i} }); set(b+1) }) };
+    addEventListener('scroll',scroll,{passive:true});
+    new IntersectionObserver(function(x){ vis=x[0].isIntersecting; stop();
+      if(vis&&!hand&&!calm&&!vuzko.matches) timer=setInterval(function(){ set(k%it.length+1) },3200); scroll();
+    },{threshold:.25}).observe(s);
+  });
+
   /* ---------- відгук: ролик вантажиться лише після натискання ---------- */
   all('.oc-rv .v button').forEach(function(b){ b.addEventListener('click',function(){
     var x=d.createElement('video'); x.src=b.getAttribute('data-src'); x.controls=true; x.playsInline=true; x.autoplay=true; x.poster=$('img',b.parentNode).currentSrc; x.setAttribute('aria-label',b.textContent.trim());
